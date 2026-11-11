@@ -1164,17 +1164,11 @@ body#ingame :is(.dataBox, .zone_conversation, .conversation, .message,
     font-family: var(--police-interface, Geneva, Verdana, sans-serif) !important;
 }
 /* Corrige les textes explicitement blancs repérés dans le thème. */
-body#ingame .dataBox .message .zone_conversation .conversation .ligne1 {
-    color: var(--couleur-tertiaire, #fff) !important;
-}
-
-
-/* Typographie globale et détection du blanc natif : gérées par le JS v1.8.4.
-   Cela fonctionne même si le CSS distant est encore en cache. */
-
-/* HORNY 1.8.5 — Textes de fiche et infobulles natifs. */
+body#ingame .dataBox .message .zone_conversation .conversation .ligne1,
 body#ingame #zone_fiche #action_actuelle,
 body#ingame #zone_fiche #txt_credits,
-body#ingame .fakeToolTip {
+body#ingame .fakeToolTip,
+#liste_messages .content .message_titre,
+#liste_adresses .content li, #liste_contacts .content li, #liste_messages .content li{
     color: var(--couleur-tertiaire, #fff) !important;
 }
