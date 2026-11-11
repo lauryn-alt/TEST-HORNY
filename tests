@@ -126,7 +126,9 @@ form .mediumSelectInputOptions div.type1,
 #zone_dataBox .aitl .table_entete tr:hover,
 #entreprise_selecteur #selecteur_gestion.selected > .label,
 #entreprise_selecteur #selecteur_options.selected > .label,
-.infoBox .info_job .type1 {
+.infoBox .info_job .type1,
+.turn_order_title,
+#combat_zone_informations {
     color: var(--couleur-primaire) !important;
 }
 #zone_carnet .icon svg,
@@ -227,7 +229,8 @@ svg {
 #dc-agenda-panel,
 #dc-agenda-panel input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
 #dc-agenda-panel textarea,
-#dc-agenda-panel select {
+#dc-agenda-panel select,
+#combat_turn_order {
     border: 1px solid var(--couleur-primaire) !important;
 }
 #zone_fiche #statistiques li > .infos_desc_1,
@@ -672,7 +675,8 @@ textarea[name^="comment_histo_"],
 #dc-agenda-panel .dc-add-form select option,
 form .longSelectInputOptions .enabled,
 form .mediumSelectInputOptions .enabled,
-form .variableSelectInputOptions .enabled {
+form .variableSelectInputOptions .enabled,
+.turn_rank {
     background: var(--couleur-background) !important;
 }
 .content:has(> form.message_nouveau),
