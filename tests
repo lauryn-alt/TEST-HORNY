@@ -1167,3 +1167,19 @@ body#ingame :is(.dataBox, .zone_conversation, .conversation, .message,
 body#ingame .dataBox .message .zone_conversation .conversation .ligne1 {
     color: var(--couleur-tertiaire, #fff) !important;
 }
+
+
+/* HORNY 1.8.3 — typographie globale (y compris div/span et contenus dynamiques).
+   Ne pas modifier les glyphes des polices d'icônes. */
+body#ingame :not(svg):not(svg *):not(.fa):not([class^="fa-"]):not([class*=" fa-"]):not(.material-icons):not(.material-symbols-outlined):not(.material-symbols-rounded):not(.glyphicon):not([class^="glyphicon-"]):not([class*=" glyphicon-"]):not(.iconfont):not(.icon-font):not(.codicon):not([class^="icon-"]):not([class*=" icon-"]) {
+    font-family: var(--police-interface, Geneva, Verdana, sans-serif) !important;
+}
+/* L'attribut est posé uniquement si la couleur réellement calculée est
+   blanche ; les textes colorés (BBCode, statuts, alertes...) sont épargnés. */
+body#ingame [data-horny-native-white="1"] {
+    color: var(--couleur-tertiaire, #ffffff) !important;
+}
+body#ingame input::placeholder,
+body#ingame textarea::placeholder {
+    font-family: var(--police-interface, Geneva, Verdana, sans-serif) !important;
+}
