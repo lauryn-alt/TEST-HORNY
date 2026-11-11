@@ -1172,3 +1172,10 @@ body#ingame .fakeToolTip,
 #liste_adresses .content li, #liste_contacts .content li, #liste_messages .content li{
     color: var(--couleur-tertiaire, #fff) !important;
 }
+
+/* v1.8.6 — Les textes natifs #fff ET #eee sont détectés par le JS
+   et remplacés par --couleur-tertiaire. Le CSS seul ne peut pas
+   sélectionner un élément selon sa couleur calculée. */
+body#ingame [data-horny-native-white="1"] {
+    color: var(--couleur-tertiaire, #fff) !important;
+}
