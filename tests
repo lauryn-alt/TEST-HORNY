@@ -1169,17 +1169,5 @@ body#ingame .dataBox .message .zone_conversation .conversation .ligne1 {
 }
 
 
-/* HORNY 1.8.3 — typographie globale (y compris div/span et contenus dynamiques).
-   Ne pas modifier les glyphes des polices d'icônes. */
-body#ingame :not(svg):not(svg *):not(.fa):not([class^="fa-"]):not([class*=" fa-"]):not(.material-icons):not(.material-symbols-outlined):not(.material-symbols-rounded):not(.glyphicon):not([class^="glyphicon-"]):not([class*=" glyphicon-"]):not(.iconfont):not(.icon-font):not(.codicon):not([class^="icon-"]):not([class*=" icon-"]) {
-    font-family: var(--police-interface, Geneva, Verdana, sans-serif) !important;
-}
-/* L'attribut est posé uniquement si la couleur réellement calculée est
-   blanche ; les textes colorés (BBCode, statuts, alertes...) sont épargnés. */
-body#ingame [data-horny-native-white="1"] {
-    color: var(--couleur-tertiaire, #ffffff) !important;
-}
-body#ingame input::placeholder,
-body#ingame textarea::placeholder {
-    font-family: var(--police-interface, Geneva, Verdana, sans-serif) !important;
-}
+/* Typographie globale et détection du blanc natif : gérées par le JS v1.8.4.
+   Cela fonctionne même si le CSS distant est encore en cache. */
