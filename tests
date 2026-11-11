@@ -127,7 +127,7 @@ form .mediumSelectInputOptions div.type1,
 #entreprise_selecteur #selecteur_gestion.selected > .label,
 #entreprise_selecteur #selecteur_options.selected > .label,
 .infoBox .info_job .type1,
-.turn_order_title,
+body#ingame .turn_order_title,
 #combat_zone_informations {
     color: var(--couleur-primaire) !important;
 }
@@ -230,7 +230,7 @@ svg {
 #dc-agenda-panel input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
 #dc-agenda-panel textarea,
 #dc-agenda-panel select,
-#combat_turn_order {
+body#ingame #combat_turn_order {
     border: 1px solid var(--couleur-primaire) !important;
 }
 #zone_fiche #statistiques li > .infos_desc_1,
