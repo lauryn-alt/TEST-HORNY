@@ -1,284 +1,1165 @@
+/* VARIABLES DU THÈME */
+:root {
+    --couleur-primaire: #95bb41;
+    --couleur-secondaire: #59663c9c;
+    --couleur-tertiaire: #fff;
+    --couleur-background: #3d442b;
+    --couleur-bordure-sombre: #000000d4;
+    --couleur-ombre-blanche: #fff;
+    --img-quete: url("https://i.imgur.com/yn1BP50.png");
+    --img-stock: url("https://i.imgur.com/DdtZpPo.png");
+    --img-loader: url("http://image.noelshack.com/fichiers/2013/50/1386602388-loader1.gif");
+    --img-chat: url("https://i.imgur.com/C34adJd.png");
+    --img-zone-droite: url("https://i.imgur.com/Aygz15c.png");
+    --img-inventaire: url("https://i.imgur.com/FxN9Quz.png");
+    --img-hologramme: url("https://i.imgur.com/P2DGHZy.png");
+    --dc-img-stocks-mise-en-vente: url("https://www.dreadcast.net/images/fr/design/fond_stocks_mev3.png");
+    --dc-img-technopole: url("https://www.dreadcast.net/images/fr/design/fond_technopole.png");
+    --dc-img-icones: url("https://www.dreadcast.net/images/fr/design/icones/icones.png");
+    --dc-img-building-actions: url("https://www.dreadcast.net/images/fr/design/fond_building_actions.png");
+    --dc-img-travail: url("https://www.dreadcast.net/images/fr/design/travail.png");
+    --dc-img-objet-loader: url("https://www.dreadcast.net/images/fr/design/objet_loader.gif");
+    --dc-img-loader1: url("https://www.dreadcast.net/images/fr/design/loader1.gif");
+    --dc-img-reward-box-background: url("https://www.dreadcast.net/images/fr/design/fond_rewardBox.png");
+    --dc-img-reward-box-icons: url("https://www.dreadcast.net/images/fr/design/images_rewardBox.png");
+    --dc-img-icon-stats: url("https://www.dreadcast.net/images/fr/design/icones/icon_stats.png");
+    --dc-img-fonds: url("https://www.dreadcast.net/images/fr/design/fonds.png");
+    --dc-img-interface-icons: url("https://www.dreadcast.net/images/fr/design/fond_interface_icons.png");
+    --dc-img-bouton-repeat-x: url("https://www.dreadcast.net/images/fr/design/fond_bouton_repeatX.png");
+    --dc-img-compteur: url("https://www.dreadcast.net/images/fr/design/compteur.png");
+    --dc-img-carte-cadre: url("https://www.dreadcast.net/images/fr/design/carte_cadre.png");
+    --dc-img-btn-actions: url("https://www.dreadcast.net/images/fr/design/boutons/btn_actions.png");
+    --dc-img-boutons: url("https://www.dreadcast.net/images/fr/design/boutons/boutons.png");
+    --dc-img-map-actions: url("https://www.dreadcast.net/images/carte/map_actions_bouton1.png");
+    --dc-img-actions-speciales-bg: url("https://www.dreadcast.net/images/fr/design/fond_actions_speciales_bg.jpg");
+    --dc-img-actions-speciales: url("https://www.dreadcast.net/images/fr/design/fond_actions_speciales.png");
+    --dc-img-champ-select-bord: url("https://www.dreadcast.net/images/fr/design/champselect_1_bord.png");
+    --filtre-icones: hue-rotate(240deg) saturate(100%) brightness(100%);
+    --filtre-fonds: brightness(15%);
+    --ombre-neon: 0 0 2px 0 var(--couleur-ombre-blanche), 0 0 10px 0 var(--couleur-primaire), 2px 2px 5px -1px var(--couleur-primaire), inset 0 0 3px var(--couleur-ombre-blanche), inset 0 0 5px 0 var(--couleur-primaire);
+    --ombre-neon-sombre: 0 0 2px 0 var(--couleur-ombre-blanche), 0 0 10px 0 var(--couleur-background), 2px 2px 5px -1px var(--couleur-background), inset 0 0 3px var(--couleur-ombre-blanche), inset 0 0 5px 0 var(--couleur-background);
+    --police-interface: Geneva, Verdana, sans-serif;
+    --aitl-fond: var(--couleur-background);
+    --aitl-panneau: var(--couleur-background);
+    --aitl-entete: var(--couleur-secondaire);
+    --aitl-menu: var(--couleur-secondaire);
+    --aitl-menu-survol: var(--couleur-primaire);
+    --aitl-texte: var(--couleur-tertiaire);
+    --aitl-lien: var(--couleur-primaire);
+    --aitl-bordure: var(--couleur-bordure-sombre);
+    --aitl-champ: var(--couleur-background);
+    --aitl-bouton: var(--couleur-secondaire);
+    --aitl-bouton-survol: var(--couleur-primaire);
+}
+
 /* VARIABLES */
-:root{--couleur-primaire:#95bb41;}
-:root{--couleur-secondaire:#59663c9c;}
-:root{--couleur-tertiaire:#fff;}
-:root{--couleur-background:#3d442b;}
-:root{--couleur-bordure-sombre:#000000d4;}
-:root{--couleur-ombre-blanche:#fff;}
-:root{--img-quete:url("https://i.imgur.com/yn1BP50.png");}
-:root{--img-stock:url("https://i.imgur.com/DdtZpPo.png");}
-:root{--img-loader:url("http://image.noelshack.com/fichiers/2013/50/1386602388-loader1.gif");}
-:root{--img-chat:url("https://i.imgur.com/C34adJd.png");}
-:root{--img-zone-droite:url("https://i.imgur.com/Aygz15c.png");}
-:root{--img-inventaire:url("https://i.imgur.com/FxN9Quz.png");}
-:root{--img-hologramme:url("https://i.imgur.com/P2DGHZy.png");}
-:root{--dc-img-stocks-mise-en-vente:url("https://www.dreadcast.net/images/fr/design/fond_stocks_mev3.png");}
-:root{--dc-img-technopole:url("https://www.dreadcast.net/images/fr/design/fond_technopole.png");}
-:root{--dc-img-icones:url("https://www.dreadcast.net/images/fr/design/icones/icones.png");}
-:root{--dc-img-building-actions:url("https://www.dreadcast.net/images/fr/design/fond_building_actions.png");}
-:root{--dc-img-travail:url("https://www.dreadcast.net/images/fr/design/travail.png");}
-:root{--dc-img-objet-loader:url("https://www.dreadcast.net/images/fr/design/objet_loader.gif");}
-:root{--dc-img-loader1:url("https://www.dreadcast.net/images/fr/design/loader1.gif");}
-:root{--dc-img-reward-box-background:url("https://www.dreadcast.net/images/fr/design/fond_rewardBox.png");}
-:root{--dc-img-reward-box-icons:url("https://www.dreadcast.net/images/fr/design/images_rewardBox.png");}
-:root{--dc-img-icon-stats:url("https://www.dreadcast.net/images/fr/design/icones/icon_stats.png");}
-:root{--dc-img-fonds:url("https://www.dreadcast.net/images/fr/design/fonds.png");}
-:root{--dc-img-interface-icons:url("https://www.dreadcast.net/images/fr/design/fond_interface_icons.png");}
-:root{--dc-img-bouton-repeat-x:url("https://www.dreadcast.net/images/fr/design/fond_bouton_repeatX.png");}
-:root{--dc-img-compteur:url("https://www.dreadcast.net/images/fr/design/compteur.png");}
-:root{--dc-img-carte-cadre:url("https://www.dreadcast.net/images/fr/design/carte_cadre.png");}
-:root{--dc-img-btn-actions:url("https://www.dreadcast.net/images/fr/design/boutons/btn_actions.png");}
-:root{--dc-img-boutons:url("https://www.dreadcast.net/images/fr/design/boutons/boutons.png");}
-:root{--dc-img-map-actions:url("https://www.dreadcast.net/images/carte/map_actions_bouton1.png");}
-:root{--dc-img-actions-speciales-bg:url("https://www.dreadcast.net/images/fr/design/fond_actions_speciales_bg.jpg");}
-:root{--dc-img-actions-speciales:url("https://www.dreadcast.net/images/fr/design/fond_actions_speciales.png");}
-:root{--dc-img-champ-select-bord:url("https://www.dreadcast.net/images/fr/design/champselect_1_bord.png");}
-:root{--filtre-icones:hue-rotate(240deg) saturate(100%) brightness(100%);}
-:root{--filtre-fonds:brightness(15%);}
-:root{--ombre-neon:0 0 2px 0 var(--couleur-ombre-blanche), 0 0 10px 0 var(--couleur-primaire), 2px 2px 5px -1px var(--couleur-primaire), inset 0 0 3px var(--couleur-ombre-blanche), inset 0 0 5px 0 var(--couleur-primaire);}
-:root{--ombre-neon-sombre:0 0 2px 0 var(--couleur-ombre-blanche), 0 0 10px 0 var(--couleur-background), 2px 2px 5px -1px var(--couleur-background), inset 0 0 3px var(--couleur-ombre-blanche), inset 0 0 5px 0 var(--couleur-background);}
-:root{--police-interface:Geneva, Verdana, sans-serif;}
-:root{--aitl-fond:var(--couleur-background);}
-:root{--aitl-panneau:var(--couleur-background);}
-:root{--aitl-entete:var(--couleur-secondaire);}
-:root{--aitl-menu:var(--couleur-secondaire);}
-:root{--aitl-menu-survol:var(--couleur-primaire);}
-:root{--aitl-texte:var(--couleur-tertiaire);}
-:root{--aitl-lien:var(--couleur-primaire);}
-:root{--aitl-bordure:var(--couleur-bordure-sombre);}
-:root{--aitl-champ:var(--couleur-background);}
-:root{--aitl-bouton:var(--couleur-secondaire);}
-:root{--aitl-bouton-survol:var(--couleur-primaire);}
 
 /* COULEUR PRIMAIRE */
 #zone_quete,
-#zone_fiche #txt_titre, #zone_fiche #statistiques .infostats .max, #ciseauxInventaire, #poubelleInventaire, #statsInventaire, #stockInventaire, #visiofwi_open, #chat_preview .chatContent, #zone_chat .zone_infos, .grid_head_travail_logement .btn.link.infoAide, #zone_messagerie #display_messagerie, #zone_carnet .btnTxt, #zone_messagerie .btnTxt, #zone_carnet .infoAide, #zone_chat #onglets_chat li.selected, #zone_chat .more, #chatForm .text_mode, #lieu_actuel .titre1, .quete_tab.btnTxt, .quete_fleche, .quete_aide, #reward_slot_montant, #annexe_inventaire .valeur, .btnTxt, #zone_travail .type0, #dc-carnet-agenda-button-v140, #acc_actuel .precision, #liste_stocks .infos_batiment .nom, #liste_stocks .stock table .type1, #liste_stocks_custom .stock table .type1, #zone_rewardBox .small .data1, .dataBox .aide_content h2, .dataBox .message .zone_conversation .conversation .ligne2, .cercle_dashboard .encart ul li > a, #page_gestion .entreprise_infos_generales .type1, #page_local .entreprise_infos_generales span.type1, #page_postes .entreprise_infos_generales span.type1, form .mediumSelectInputOptions div.type1, #db_actions_speciales .titre, #zone_dataBox .livreRP .livremessage .precision, .couleur2, #ingame #bandeau .link:hover, #liste_prisonniers th, #entreprise_historique .entreprise_historique_ligne > span:first-child, #chatContent .white > span > em, .btnTxt[id*="nm_edit_description_"]:hover, .grid_head_travail_logement .btn.link.infoAide.select, .grid_head_travail_logement .btn.link.infoAide:hover,
+#zone_fiche #txt_titre,
+#zone_fiche #statistiques .infostats .max,
+#ciseauxInventaire,
+#poubelleInventaire,
+#statsInventaire,
+#stockInventaire,
+#visiofwi_open,
+#chat_preview .chatContent,
+#zone_chat .zone_infos,
+.grid_head_travail_logement .btn.link.infoAide,
+#zone_messagerie #display_messagerie,
+#zone_carnet .btnTxt,
+#zone_messagerie .btnTxt,
+#zone_carnet .infoAide,
+#zone_chat #onglets_chat li.selected,
+#zone_chat .more,
+#chatForm .text_mode,
+#lieu_actuel .titre1,
+.quete_tab.btnTxt,
+.quete_fleche,
+.quete_aide,
+#reward_slot_montant,
+#annexe_inventaire .valeur,
+.btnTxt,
+#zone_travail .type0,
+#dc-carnet-agenda-button-v140,
+#acc_actuel .precision,
+#liste_stocks .infos_batiment .nom,
+#liste_stocks .stock table .type1,
+#liste_stocks_custom .stock table .type1,
+#zone_rewardBox .small .data1,
+.dataBox .aide_content h2,
+.dataBox .message .zone_conversation .conversation .ligne2,
+.cercle_dashboard .encart ul li > a,
+#page_gestion .entreprise_infos_generales .type1,
+#page_local .entreprise_infos_generales span.type1,
+#page_postes .entreprise_infos_generales span.type1,
+form .mediumSelectInputOptions div.type1,
+#db_actions_speciales .titre,
+#zone_dataBox .livreRP .livremessage .precision,
+.couleur2,
+#ingame #bandeau .link:hover,
+#liste_prisonniers th,
+#entreprise_historique .entreprise_historique_ligne > span:first-child,
+#chatContent .white > span > em,
+.btnTxt[id*="nm_edit_description_"]:hover,
+.grid_head_travail_logement .btn.link.infoAide.select,
+.grid_head_travail_logement .btn.link.infoAide:hover,
 #dc-agenda-toggle,
-#dc-agenda-topbar b, #dc-agenda-panel .dc-tab.active, #dc-agenda-panel .dc-cal-title, #dc-agenda-panel .dc-cal-nav, #dc-agenda-panel .dc-day-modal-back, #dc-agenda-panel .dc-day-modal-title, #dc-agenda-panel .dc-evt-title, #dc-agenda-panel .dc-evt-share-btn, #dc-agenda-panel .dc-panel-section h4, #dc-agenda-panel .dc-todo-note-btn.has-note, #dc-agenda-panel .dc-todo-footer span.link, #dc-agenda-panel .dc-status-msg, #dc-agenda-panel #select-export-filter-clear,
-#dc-agenda-panel .dc-add-btn, .dc-agenda-share-btn,
-#dc-agenda-panel .dc-badge-local,
-#zone_dataBox .aitl .table_entete td.type1,
-#zone_dataBox .aitl .table_entete td.selected, #zone_dataBox .aitl .table_entete tr:hover,
-#entreprise_selecteur #selecteur_gestion.selected > .label, #entreprise_selecteur #selecteur_options.selected > .label,
-.infoBox .info_job .type1{color:var(--couleur-primaire) !important;}
-#zone_carnet .icon svg, #zone_messagerie .icon svg, #zone_fiche #barre_experience svg, #zone_fiche #barre_forme svg, #zone_fiche #barre_sante svg, #zone_fiche #icon_action svg, #zone_fiche #statistiques li svg, #combat_menu div svg, #zone_actions div svg, svg{fill:var(--couleur-primaire);}
-#zone_fiche .barre_inv, #combat_menu > div.active > svg, #zone_actions > div.active > svg, #zone_dataBox .cercle_dashboard .navigation li.selected, #zone_dataBox .cercle_dashboard .navigation li:hover, #zone_carnet .btnTxt.selected, #zone_carnet .btnTxt:hover, #zone_carnet .infoAide:hover, #zone_messagerie .btnTxt.selected, #zone_messagerie .btnTxt:hover, #zone_messagerie #display_messagerie:hover, #zone_messagerie #display_messagerie.selected, #dc-carnet-agenda-button-v140:hover, #dc-carnet-agenda-button-v140.selected, .btn_message_gradient, #consulter_compte:hover, #creer_compte:hover, #fermer_compte:hover, .transfert .action2.link:hover, .transfert .action1.link:hover, #db_mes_achats1 .btnTxt.one-third:hover, #db_mes_achats2 .btnTxt.one-third:hover, .case_objet.btn_voir_plus.btnTxt:hover, .btnTxt[onclick*="changeMenu(this, '#resume_compte');"]:hover, .btnTxt[onclick*="changeMenu(this, '#inventaire_compte');"]:hover, .btnTxt[onclick*="changeMenu(this, '#credits_compte');"]:hover, .btnTxt[onclick*="closeDataBox('db_compte_bancaire');"]:hover, #transfert_pills .btnTxt:hover, #db_mes_achats1 .informations .btnTxt:hover, #stockInventaire.hover, #stockInventaire:hover, #stockInventaire.selected, #ciseauxInventaire.hover, #ciseauxInventaire.selected, #ciseauxInventaire:hover, #poubelleInventaire.hover, #poubelleInventaire:hover, #poubelleInventaire.selected, #statsInventaire.hover, #statsInventaire:hover, #statsInventaire.selected, #visiofwi_open:hover, #visiofwi_open.selected{background:var(--couleur-primaire);}
-#chatForm, #chatForm .text_valider, #chatForm .text_mode, #zone_chat .more, #ciseauxInventaire, #poubelleInventaire, #visiofwi_open, .inventaire_content #statsInventaire, #stockInventaire.selected, #stockInventaire, #combat_menu > div.active > svg, #zone_actions > div.active > svg, .quete_aide, .btnTxt, #zone_carnet .infoAide, .btn_message_gradient, #dc-carnet-agenda-panel-v140, #dc-carnet-agenda-modal-v140 .dc-agenda-modal-box, #dc-carnet-agenda-day-modal-v140 .dc-agenda-modal-box, #dc-carnet-agenda-panel-v140 .dc-agenda-day, #dc-carnet-agenda-modal-v140 input[type="text"], #dc-carnet-agenda-modal-v140 input[type="date"], #dc-carnet-agenda-modal-v140 input[type="time"], #dc-carnet-agenda-modal-v140 select, #dc-carnet-agenda-modal-v140 textarea, .deck_type_1 .deck_main, .deck_type_2 .deck_main, .deck_type_3 .deck_main, .deck_type_4 .deck_main, .deck_type_5 .deck_main, .evilBox, #cercle_nav_slider > ul.nav_elt.historique > li:last-child, #batiment_gestion, #liste_stocks .logement_minimap, #dc-carnet-agenda-panel-v140 button, #dc-carnet-agenda-modal-v140 button:not(.dc-agenda-color), #dc-carnet-agenda-day-modal-v140 button, #zone_fiche #statistiques li .infos,
-#dc-agenda-panel,
-#dc-agenda-panel input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), #dc-agenda-panel textarea, #dc-agenda-panel select{border:1px solid var(--couleur-primaire) !important;}
-#zone_fiche #statistiques li > .infos_desc_1, .dataBox .head, #db_group_dashboard{border-right:1px solid var(--couleur-primaire);}
-#zone_fiche #statistiques li > .infos_desc_1, .dataBox .head, #db_group_dashboard,
-#zone_chat .connectes, #zone_chat #onglets_chat{border-bottom:1px solid var(--couleur-primaire);}
-#zone_fiche #statistiques li > .infos_desc_1, .dataBox .head, #db_group_dashboard{border-left:1px solid var(--couleur-primaire);}
-#zone_dataBox .meuble_inventaire .case_objet.linkBox_vide{border-color:var(--couleur-primaire);}
-#dc-agenda-topbar, #dc-agenda-tabs,
-#zone_dataBox .aitl .table_entete td.type1,
-#zone_dataBox .aitl .table_entete td.selected, #zone_dataBox .aitl .table_entete tr:hover{border-bottom:1px solid var(--couleur-primaire) !important;}
-#dc-agenda-panel .dc-panel-section, #dc-agenda-panel .dc-import-row,
+#dc-agenda-topbar b,
 #dc-agenda-panel .dc-tab.active,
-#dc-agenda-panel .dc-evt-card, #dc-agenda-panel .dc-todo-item{border-bottom-color:var(--couleur-primaire) !important;}
-#dc-agenda-toggle,
-#dc-agenda-panel .dc-day-cell:hover, #dc-agenda-panel .dc-day-cell.today,
-#dc-agenda-panel .dc-add-form, #dc-agenda-panel .dc-cal-nav, #dc-agenda-panel .dc-cal-today-btn, #dc-agenda-panel .dc-btn.secondary, #dc-agenda-panel .dc-file-label,
-#dc-agenda-panel .dc-add-btn, .dc-agenda-share-btn,
+#dc-agenda-panel .dc-cal-title,
+#dc-agenda-panel .dc-cal-nav,
+#dc-agenda-panel .dc-day-modal-back,
+#dc-agenda-panel .dc-day-modal-title,
+#dc-agenda-panel .dc-evt-title,
+#dc-agenda-panel .dc-evt-share-btn,
+#dc-agenda-panel .dc-panel-section h4,
+#dc-agenda-panel .dc-todo-note-btn.has-note,
+#dc-agenda-panel .dc-todo-footer span.link,
+#dc-agenda-panel .dc-status-msg,
+#dc-agenda-panel #select-export-filter-clear,
+#dc-agenda-panel .dc-add-btn,
+.dc-agenda-share-btn,
 #dc-agenda-panel .dc-badge-local,
-#zone_dataBox .aitl .navigation > .titre, #zone_dataBox .aitl .actions > .titre, #zone_dataBox .aitl .aitl_page > .titre, #zone_dataBox .aitl .aitl_page.annonce > .titre, .dataBox .aitl .navigation > .titre, .dataBox .aitl .actions > .titre, .dataBox .aitl .aitl_page > .titre, .dataBox .aitl .aitl_page.annonce > .titre,
-#zone_dataBox .aitl input, #zone_dataBox .aitl textarea, #zone_dataBox .aitl select, .dataBox .aitl input, .dataBox .aitl textarea, .dataBox .aitl select,
-#zone_dataBox .aitl button, #zone_dataBox .aitl input[type="button"], #zone_dataBox .aitl input[type="submit"], #zone_dataBox .aitl .bigValidInput, #zone_dataBox .aitl .aitl-submit-inline .bigValidInput, #zone_dataBox .aitl .bigValidInput.aitl-fixed-valid, #zone_dataBox .aitl .aitl_page.pilule_new .bigValidInput, #zone_dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button, .dataBox .aitl button, .dataBox .aitl input[type="button"], .dataBox .aitl input[type="submit"], .dataBox .aitl .bigValidInput, .dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button,
-#zone_dataBox .aitl .aitl_page.nouvelle_annonce .previewBox, .dataBox .aitl .aitl_page.nouvelle_annonce .previewBox{border-color:var(--couleur-primaire) !important;}
-#dc-agenda-panel input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), #dc-agenda-panel textarea, #dc-agenda-panel select,
-#dc-agenda-panel input[type="checkbox"], #dc-agenda-panel input[type="radio"]{accent-color:var(--couleur-primaire) !important;}
-#dc-agenda-panel .dc-btn:not(.secondary), #dc-agenda-panel .dc-add-form button, #dc-agenda-panel .dc-todo-form button{background:var(--couleur-primaire) !important;}
-#dc-agenda-panel .dc-evt-card, #dc-agenda-panel .dc-todo-item{border-top-color:var(--couleur-primaire) !important;}
-#dc-agenda-panel .dc-evt-card, #dc-agenda-panel .dc-todo-item{border-right-color:var(--couleur-primaire) !important;}
-#zone_dataBox .aitl, .dataBox .aitl{background:radial-gradient(circle at 15% 20%, rgba(255,255,255,.045), transparent 28%), radial-gradient(circle at 85% 75%, color-mix(in srgb, var(--couleur-primaire) 18%, transparent), transparent 35%), repeating-linear-gradient(135deg, rgba(255,255,255,.018) 0 1px, transparent 1px 7px), var(--aitl-fond) !important;}
-#zone_dataBox .aitl .menu:hover, .dataBox .aitl .menu:hover{background:linear-gradient(180deg, rgba(255,255,255,.08), transparent 55%), var(--aitl-menu-survol) !important;}
-#zone_dataBox .aitl a, #zone_dataBox .aitl .link, #zone_dataBox .aitl .aitl-auto-link, .dataBox .aitl a, .dataBox .aitl .link, .dataBox .aitl .aitl-auto-link{color:var(--aitl-lien) !important;}
-#zone_dataBox .aitl input, #zone_dataBox .aitl textarea, #zone_dataBox .aitl select, .dataBox .aitl input, .dataBox .aitl textarea, .dataBox .aitl select{accent-color:var(--couleur-primaire);}
-#zone_dataBox .aitl button:hover, #zone_dataBox .aitl input[type="button"]:hover, #zone_dataBox .aitl input[type="submit"]:hover, #zone_dataBox .aitl .bigValidInput:hover, #zone_dataBox .aitl .aitl-submit-inline .bigValidInput:hover, #zone_dataBox .aitl .bigValidInput.aitl-fixed-valid:hover, #zone_dataBox .aitl .aitl_page.pilule_new .bigValidInput:hover, #zone_dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button:hover, .dataBox .aitl button:hover, .dataBox .aitl .bigValidInput:hover, .dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button:hover{background:var(--aitl-bouton-survol) !important;}
-#zone_dataBox .aitl .aitl_page, .dataBox .aitl .aitl_page{scrollbar-color:var(--couleur-primaire) var(--aitl-fond) !important;}
-#zone_dataBox .aitl .aitl_page::-webkit-scrollbar-thumb, .dataBox .aitl .aitl_page::-webkit-scrollbar-thumb{background:linear-gradient(180deg, rgba(255,255,255,.18), rgba(0,0,0,.20)), var(--couleur-primaire) !important;}
-#zone_dataBox .aitl .table_entete td.selected, #zone_dataBox .aitl .table_entete tr:hover{border-top:1px solid var(--couleur-primaire) !important;}
-body#ingame .deck_type_4{background:linear-gradient( 180deg, var(--couleur-background) 0%, var(--couleur-secondaire) 25%, var(--couleur-primaire) 50%, var(--couleur-secondaire) 75%, var(--couleur-background) 100% ) !important;}
+#zone_dataBox .aitl .table_entete td.type1,
+#zone_dataBox .aitl .table_entete td.selected,
+#zone_dataBox .aitl .table_entete tr:hover,
+#entreprise_selecteur #selecteur_gestion.selected > .label,
+#entreprise_selecteur #selecteur_options.selected > .label,
+.infoBox .info_job .type1 {
+    color: var(--couleur-primaire) !important;
+}
+#zone_carnet .icon svg,
+#zone_messagerie .icon svg,
+#zone_fiche #barre_experience svg,
+#zone_fiche #barre_forme svg,
+#zone_fiche #barre_sante svg,
+#zone_fiche #icon_action svg,
+#zone_fiche #statistiques li svg,
+#combat_menu div svg,
+#zone_actions div svg,
+svg {
+    fill: var(--couleur-primaire);
+}
+#zone_fiche .barre_inv,
+#combat_menu > div.active > svg,
+#zone_actions > div.active > svg,
+#zone_dataBox .cercle_dashboard .navigation li.selected,
+#zone_dataBox .cercle_dashboard .navigation li:hover,
+#zone_carnet .btnTxt.selected,
+#zone_carnet .btnTxt:hover,
+#zone_carnet .infoAide:hover,
+#zone_messagerie .btnTxt.selected,
+#zone_messagerie .btnTxt:hover,
+#zone_messagerie #display_messagerie:hover,
+#zone_messagerie #display_messagerie.selected,
+#dc-carnet-agenda-button-v140:hover,
+#dc-carnet-agenda-button-v140.selected,
+.btn_message_gradient,
+#consulter_compte:hover,
+#creer_compte:hover,
+#fermer_compte:hover,
+.transfert .action2.link:hover,
+.transfert .action1.link:hover,
+#db_mes_achats1 .btnTxt.one-third:hover,
+#db_mes_achats2 .btnTxt.one-third:hover,
+.case_objet.btn_voir_plus.btnTxt:hover,
+.btnTxt[onclick*="changeMenu(this, '#resume_compte');"]:hover,
+.btnTxt[onclick*="changeMenu(this, '#inventaire_compte');"]:hover,
+.btnTxt[onclick*="changeMenu(this, '#credits_compte');"]:hover,
+.btnTxt[onclick*="closeDataBox('db_compte_bancaire');"]:hover,
+#transfert_pills .btnTxt:hover,
+#db_mes_achats1 .informations .btnTxt:hover,
+#stockInventaire.hover,
+#stockInventaire:hover,
+#stockInventaire.selected,
+#ciseauxInventaire.hover,
+#ciseauxInventaire.selected,
+#ciseauxInventaire:hover,
+#poubelleInventaire.hover,
+#poubelleInventaire:hover,
+#poubelleInventaire.selected,
+#statsInventaire.hover,
+#statsInventaire:hover,
+#statsInventaire.selected,
+#visiofwi_open:hover,
+#visiofwi_open.selected {
+    background: var(--couleur-primaire);
+}
+#chatForm,
+#chatForm .text_valider,
+#chatForm .text_mode,
+#zone_chat .more,
+#ciseauxInventaire,
+#poubelleInventaire,
+#visiofwi_open,
+.inventaire_content #statsInventaire,
+#stockInventaire.selected,
+#stockInventaire,
+#combat_menu > div.active > svg,
+#zone_actions > div.active > svg,
+.quete_aide,
+.btnTxt,
+#zone_carnet .infoAide,
+.btn_message_gradient,
+#dc-carnet-agenda-panel-v140,
+#dc-carnet-agenda-modal-v140 .dc-agenda-modal-box,
+#dc-carnet-agenda-day-modal-v140 .dc-agenda-modal-box,
+#dc-carnet-agenda-panel-v140 .dc-agenda-day,
+#dc-carnet-agenda-modal-v140 input[type="text"],
+#dc-carnet-agenda-modal-v140 input[type="date"],
+#dc-carnet-agenda-modal-v140 input[type="time"],
+#dc-carnet-agenda-modal-v140 select,
+#dc-carnet-agenda-modal-v140 textarea,
+.deck_type_1 .deck_main,
+.deck_type_2 .deck_main,
+.deck_type_3 .deck_main,
+.deck_type_4 .deck_main,
+.deck_type_5 .deck_main,
+.evilBox,
+#cercle_nav_slider > ul.nav_elt.historique > li:last-child,
+#batiment_gestion,
+#liste_stocks .logement_minimap,
+#dc-carnet-agenda-panel-v140 button,
+#dc-carnet-agenda-modal-v140 button:not(.dc-agenda-color),
+#dc-carnet-agenda-day-modal-v140 button,
+#zone_fiche #statistiques li .infos,
+#dc-agenda-panel,
+#dc-agenda-panel input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+#dc-agenda-panel textarea,
+#dc-agenda-panel select {
+    border: 1px solid var(--couleur-primaire) !important;
+}
+#zone_fiche #statistiques li > .infos_desc_1,
+.dataBox .head,
+#db_group_dashboard {
+    border-right: 1px solid var(--couleur-primaire);
+}
+#zone_fiche #statistiques li > .infos_desc_1,
+.dataBox .head,
+#db_group_dashboard,
+#zone_chat .connectes,
+#zone_chat #onglets_chat {
+    border-bottom: 1px solid var(--couleur-primaire);
+}
+#zone_fiche #statistiques li > .infos_desc_1,
+.dataBox .head,
+#db_group_dashboard {
+    border-left: 1px solid var(--couleur-primaire);
+}
+#zone_dataBox .meuble_inventaire .case_objet.linkBox_vide {
+    border-color: var(--couleur-primaire);
+}
+#dc-agenda-topbar,
+#dc-agenda-tabs,
+#zone_dataBox .aitl .table_entete td.type1,
+#zone_dataBox .aitl .table_entete td.selected,
+#zone_dataBox .aitl .table_entete tr:hover {
+    border-bottom: 1px solid var(--couleur-primaire) !important;
+}
+#dc-agenda-panel .dc-panel-section,
+#dc-agenda-panel .dc-import-row,
+#dc-agenda-panel .dc-tab.active,
+#dc-agenda-panel .dc-evt-card,
+#dc-agenda-panel .dc-todo-item {
+    border-bottom-color: var(--couleur-primaire) !important;
+}
+#dc-agenda-toggle,
+#dc-agenda-panel .dc-day-cell:hover,
+#dc-agenda-panel .dc-day-cell.today,
+#dc-agenda-panel .dc-add-form,
+#dc-agenda-panel .dc-cal-nav,
+#dc-agenda-panel .dc-cal-today-btn,
+#dc-agenda-panel .dc-btn.secondary,
+#dc-agenda-panel .dc-file-label,
+#dc-agenda-panel .dc-add-btn,
+.dc-agenda-share-btn,
+#dc-agenda-panel .dc-badge-local,
+#zone_dataBox .aitl .navigation > .titre,
+#zone_dataBox .aitl .actions > .titre,
+#zone_dataBox .aitl .aitl_page > .titre,
+#zone_dataBox .aitl .aitl_page.annonce > .titre,
+.dataBox .aitl .navigation > .titre,
+.dataBox .aitl .actions > .titre,
+.dataBox .aitl .aitl_page > .titre,
+.dataBox .aitl .aitl_page.annonce > .titre,
+#zone_dataBox .aitl input,
+#zone_dataBox .aitl textarea,
+#zone_dataBox .aitl select,
+.dataBox .aitl input,
+.dataBox .aitl textarea,
+.dataBox .aitl select,
+#zone_dataBox .aitl button,
+#zone_dataBox .aitl input[type="button"],
+#zone_dataBox .aitl input[type="submit"],
+#zone_dataBox .aitl .bigValidInput,
+#zone_dataBox .aitl .aitl-submit-inline .bigValidInput,
+#zone_dataBox .aitl .bigValidInput.aitl-fixed-valid,
+#zone_dataBox .aitl .aitl_page.pilule_new .bigValidInput,
+#zone_dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button,
+.dataBox .aitl button,
+.dataBox .aitl input[type="button"],
+.dataBox .aitl input[type="submit"],
+.dataBox .aitl .bigValidInput,
+.dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button,
+#zone_dataBox .aitl .aitl_page.nouvelle_annonce .previewBox,
+.dataBox .aitl .aitl_page.nouvelle_annonce .previewBox {
+    border-color: var(--couleur-primaire) !important;
+}
+#dc-agenda-panel input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+#dc-agenda-panel textarea,
+#dc-agenda-panel select,
+#dc-agenda-panel input[type="checkbox"],
+#dc-agenda-panel input[type="radio"] {
+    accent-color: var(--couleur-primaire) !important;
+}
+#dc-agenda-panel .dc-btn:not(.secondary),
+#dc-agenda-panel .dc-add-form button,
+#dc-agenda-panel .dc-todo-form button {
+    background: var(--couleur-primaire) !important;
+}
+#dc-agenda-panel .dc-evt-card,
+#dc-agenda-panel .dc-todo-item {
+    border-top-color: var(--couleur-primaire) !important;
+}
+#dc-agenda-panel .dc-evt-card,
+#dc-agenda-panel .dc-todo-item {
+    border-right-color: var(--couleur-primaire) !important;
+}
+#zone_dataBox .aitl,
+.dataBox .aitl {
+    background: radial-gradient(circle at 15% 20%, rgba(255,255,255,.045), transparent 28%), radial-gradient(circle at 85% 75%, color-mix(in srgb, var(--couleur-primaire) 18%, transparent), transparent 35%), repeating-linear-gradient(135deg, rgba(255,255,255,.018) 0 1px, transparent 1px 7px), var(--aitl-fond) !important;
+}
+#zone_dataBox .aitl .menu:hover,
+.dataBox .aitl .menu:hover {
+    background: linear-gradient(180deg, rgba(255,255,255,.08), transparent 55%), var(--aitl-menu-survol) !important;
+}
+#zone_dataBox .aitl a,
+#zone_dataBox .aitl .link,
+#zone_dataBox .aitl .aitl-auto-link,
+.dataBox .aitl a,
+.dataBox .aitl .link,
+.dataBox .aitl .aitl-auto-link {
+    color: var(--aitl-lien) !important;
+}
+#zone_dataBox .aitl input,
+#zone_dataBox .aitl textarea,
+#zone_dataBox .aitl select,
+.dataBox .aitl input,
+.dataBox .aitl textarea,
+.dataBox .aitl select {
+    accent-color: var(--couleur-primaire);
+}
+#zone_dataBox .aitl button:hover,
+#zone_dataBox .aitl input[type="button"]:hover,
+#zone_dataBox .aitl input[type="submit"]:hover,
+#zone_dataBox .aitl .bigValidInput:hover,
+#zone_dataBox .aitl .aitl-submit-inline .bigValidInput:hover,
+#zone_dataBox .aitl .bigValidInput.aitl-fixed-valid:hover,
+#zone_dataBox .aitl .aitl_page.pilule_new .bigValidInput:hover,
+#zone_dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button:hover,
+.dataBox .aitl button:hover,
+.dataBox .aitl .bigValidInput:hover,
+.dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button:hover {
+    background: var(--aitl-bouton-survol) !important;
+}
+#zone_dataBox .aitl .aitl_page,
+.dataBox .aitl .aitl_page {
+    scrollbar-color: var(--couleur-primaire) var(--aitl-fond) !important;
+}
+#zone_dataBox .aitl .aitl_page::-webkit-scrollbar-thumb,
+.dataBox .aitl .aitl_page::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, rgba(255,255,255,.18), rgba(0,0,0,.20)), var(--couleur-primaire) !important;
+}
+#zone_dataBox .aitl .table_entete td.selected,
+#zone_dataBox .aitl .table_entete tr:hover {
+    border-top: 1px solid var(--couleur-primaire) !important;
+}
+body#ingame .deck_type_4 {
+    background: linear-gradient( 180deg, var(--couleur-background) 0%, var(--couleur-secondaire) 25%, var(--couleur-primaire) 50%, var(--couleur-secondaire) 75%, var(--couleur-background) 100% ) !important;
+}
 
 /* COULEUR SECONDAIRE */
-#zone_fiche #statistiques li > .infos_desc_1, #zone_fiche .barre_border .fa-caret-right, .grid_head_travail_logement .btn.link.infoAide, #zone_chat #onglets_chat li.selected, #zone_chat .more, #chatForm .text_mode, #chatForm .text_valider, #combat_menu div svg, #zone_actions div svg, .quete_tab.btnTxt, .quete_aide, #zone_lightBox .lightBox, #liste_emplois .postes, #zone_dataBox .cercle_dashboard .encart, #zone_dataBox .cercle_dashboard .nav_elts, #zone_dataBox .cercle_dashboard .navigation li, .btnTxt, #menu_actions .action_perso .inset_action_perso, #zone_carnet .btnTxt, #zone_messagerie .btnTxt, #zone_messagerie #display_messagerie, #zone_carnet .infoAide, #dc-carnet-agenda-button-v140,
-#dc-agenda-topbar, #dc-agenda-tabs,
-#dc-agenda-panel .dc-day-cell, #dc-agenda-panel .dc-add-form, #dc-agenda-panel .dc-cal-nav, #dc-agenda-panel .dc-cal-today-btn, #dc-agenda-panel .dc-add-btn, #dc-agenda-panel .dc-btn.secondary, #dc-agenda-panel .dc-file-label, .dc-agenda-share-btn,
+#zone_fiche #statistiques li > .infos_desc_1,
+#zone_fiche .barre_border .fa-caret-right,
+.grid_head_travail_logement .btn.link.infoAide,
+#zone_chat #onglets_chat li.selected,
+#zone_chat .more,
+#chatForm .text_mode,
+#chatForm .text_valider,
+#combat_menu div svg,
+#zone_actions div svg,
+.quete_tab.btnTxt,
+.quete_aide,
+#zone_lightBox .lightBox,
+#liste_emplois .postes,
+#zone_dataBox .cercle_dashboard .encart,
+#zone_dataBox .cercle_dashboard .nav_elts,
+#zone_dataBox .cercle_dashboard .navigation li,
+.btnTxt,
+#menu_actions .action_perso .inset_action_perso,
+#zone_carnet .btnTxt,
+#zone_messagerie .btnTxt,
+#zone_messagerie #display_messagerie,
+#zone_carnet .infoAide,
+#dc-carnet-agenda-button-v140,
+#dc-agenda-topbar,
+#dc-agenda-tabs,
+#dc-agenda-panel .dc-day-cell,
+#dc-agenda-panel .dc-add-form,
+#dc-agenda-panel .dc-cal-nav,
+#dc-agenda-panel .dc-cal-today-btn,
+#dc-agenda-panel .dc-add-btn,
+#dc-agenda-panel .dc-btn.secondary,
+#dc-agenda-panel .dc-file-label,
+.dc-agenda-share-btn,
 #dc-agenda-panel .dc-day-cell.today,
-#dc-agenda-panel .dc-upcoming-row:hover, #dc-agenda-panel .dc-cal-nav:hover, #dc-agenda-panel .dc-cal-today-btn:hover, #dc-agenda-panel .dc-add-btn:hover, #dc-agenda-panel .dc-btn.secondary:hover, #dc-agenda-panel .dc-file-label:hover, .dc-agenda-share-btn:hover,
-#dc-agenda-panel .dc-badge-local{background:var(--couleur-secondaire) !important;}
-#zone_fiche #txt_credits em{color:var(--couleur-secondaire);}
-.zone_conteneurs_displayed .conteneur .conteneur_content, button.text_valider.transition3s{background-color:var(--couleur-secondaire) !important;}
-#zone_dataBox .aitl .navigation > .titre, #zone_dataBox .aitl .actions > .titre, #zone_dataBox .aitl .aitl_page > .titre, #zone_dataBox .aitl .aitl_page.annonce > .titre, .dataBox .aitl .navigation > .titre, .dataBox .aitl .actions > .titre, .dataBox .aitl .aitl_page > .titre, .dataBox .aitl .aitl_page.annonce > .titre{background:linear-gradient(180deg, rgba(255,255,255,.08), transparent 55%), var(--aitl-entete) !important;}
-#zone_dataBox .aitl .menu, .dataBox .aitl .menu{background:linear-gradient(180deg, rgba(255,255,255,.045), transparent 55%), var(--aitl-menu) !important;}
-#zone_dataBox .aitl button, #zone_dataBox .aitl input[type="button"], #zone_dataBox .aitl input[type="submit"], #zone_dataBox .aitl .bigValidInput, #zone_dataBox .aitl .aitl-submit-inline .bigValidInput, #zone_dataBox .aitl .bigValidInput.aitl-fixed-valid, #zone_dataBox .aitl .aitl_page.pilule_new .bigValidInput, #zone_dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button, .dataBox .aitl button, .dataBox .aitl input[type="button"], .dataBox .aitl input[type="submit"], .dataBox .aitl .bigValidInput, .dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button{background:var(--aitl-bouton) !important;}
+#dc-agenda-panel .dc-upcoming-row:hover,
+#dc-agenda-panel .dc-cal-nav:hover,
+#dc-agenda-panel .dc-cal-today-btn:hover,
+#dc-agenda-panel .dc-add-btn:hover,
+#dc-agenda-panel .dc-btn.secondary:hover,
+#dc-agenda-panel .dc-file-label:hover,
+.dc-agenda-share-btn:hover,
+#dc-agenda-panel .dc-badge-local {
+    background: var(--couleur-secondaire) !important;
+}
+#zone_fiche #txt_credits em {
+    color: var(--couleur-secondaire);
+}
+.zone_conteneurs_displayed .conteneur .conteneur_content,
+button.text_valider.transition3s {
+    background-color: var(--couleur-secondaire) !important;
+}
+#zone_dataBox .aitl .navigation > .titre,
+#zone_dataBox .aitl .actions > .titre,
+#zone_dataBox .aitl .aitl_page > .titre,
+#zone_dataBox .aitl .aitl_page.annonce > .titre,
+.dataBox .aitl .navigation > .titre,
+.dataBox .aitl .actions > .titre,
+.dataBox .aitl .aitl_page > .titre,
+.dataBox .aitl .aitl_page.annonce > .titre {
+    background: linear-gradient(180deg, rgba(255,255,255,.08), transparent 55%), var(--aitl-entete) !important;
+}
+#zone_dataBox .aitl .menu,
+.dataBox .aitl .menu {
+    background: linear-gradient(180deg, rgba(255,255,255,.045), transparent 55%), var(--aitl-menu) !important;
+}
+#zone_dataBox .aitl button,
+#zone_dataBox .aitl input[type="button"],
+#zone_dataBox .aitl input[type="submit"],
+#zone_dataBox .aitl .bigValidInput,
+#zone_dataBox .aitl .aitl-submit-inline .bigValidInput,
+#zone_dataBox .aitl .bigValidInput.aitl-fixed-valid,
+#zone_dataBox .aitl .aitl_page.pilule_new .bigValidInput,
+#zone_dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button,
+.dataBox .aitl button,
+.dataBox .aitl input[type="button"],
+.dataBox .aitl input[type="submit"],
+.dataBox .aitl .bigValidInput,
+.dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button {
+    background: var(--aitl-bouton) !important;
+}
 
 /* COULEUR TERTIAIRE */
-#zone_fiche #statistiques ul > li, #zone_fiche #txt_pseudo, #chatForm .text_valider, #reward_slot_type,
-#dc-agenda-panel, #dc-agenda-panel .dc-day-modal,
-#dc-agenda-panel .dc-tab:hover, #dc-agenda-panel .dc-tab:not(.active), #dc-agenda-close, #dc-agenda-panel .dc-cal-toolbar, #dc-agenda-panel .dc-cal-today-btn, #dc-agenda-panel .dc-upcoming-title, #dc-agenda-panel .dc-cal-weekdays span, #dc-agenda-panel .dc-upcoming-empty, #dc-agenda-panel .dc-empty, #dc-agenda-panel .dc-todo-footer, #dc-agenda-panel .dc-todo-handle, #dc-agenda-panel .dc-todo-note-btn, #dc-agenda-panel .dc-panel-section p, #dc-agenda-panel .dc-evt-note, #dc-agenda-panel .dc-todo-note-text, #dc-agenda-panel .dc-day-num, #dc-agenda-panel .dc-evt-field b,
-#dc-agenda-panel input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), #dc-agenda-panel textarea, #dc-agenda-panel select,
-#dc-agenda-panel input::placeholder, #dc-agenda-panel textarea::placeholder,
+#zone_fiche #statistiques ul > li,
+#zone_fiche #txt_pseudo,
+#chatForm .text_valider,
+#reward_slot_type,
+#dc-agenda-panel,
+#dc-agenda-panel .dc-day-modal,
+#dc-agenda-panel .dc-tab:hover,
+#dc-agenda-panel .dc-tab:not(.active),
+#dc-agenda-close,
+#dc-agenda-panel .dc-cal-toolbar,
+#dc-agenda-panel .dc-cal-today-btn,
+#dc-agenda-panel .dc-upcoming-title,
+#dc-agenda-panel .dc-cal-weekdays span,
+#dc-agenda-panel .dc-upcoming-empty,
+#dc-agenda-panel .dc-empty,
+#dc-agenda-panel .dc-todo-footer,
+#dc-agenda-panel .dc-todo-handle,
+#dc-agenda-panel .dc-todo-note-btn,
+#dc-agenda-panel .dc-panel-section p,
+#dc-agenda-panel .dc-evt-note,
+#dc-agenda-panel .dc-todo-note-text,
+#dc-agenda-panel .dc-day-num,
+#dc-agenda-panel .dc-evt-field b,
+#dc-agenda-panel input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+#dc-agenda-panel textarea,
+#dc-agenda-panel select,
+#dc-agenda-panel input::placeholder,
+#dc-agenda-panel textarea::placeholder,
 #dc-agenda-panel .dc-add-form select option,
-#dc-agenda-panel .dc-btn.secondary, #dc-agenda-panel .dc-file-label,
-.dc-agenda-share-btn.added{color:var(--couleur-tertiaire) !important;}
-span.notif-number{background:var(--couleur-tertiaire);}
-.dataBox .message .zone_conversation .conversation .ligne1{color:var(--couleur-tertiaire, #fff);}
-#zone_dataBox .aitl, .dataBox .aitl,
-#zone_dataBox .aitl .navigation, #zone_dataBox .aitl .actions, #zone_dataBox .aitl .principal, #zone_dataBox .aitl .principal .in, #zone_dataBox .aitl .aitl_page, .dataBox .aitl .navigation, .dataBox .aitl .actions, .dataBox .aitl .principal, .dataBox .aitl .principal .in, .dataBox .aitl .aitl_page,
-#zone_dataBox .aitl .principal .texte, .dataBox .aitl .principal .texte,
-#zone_dataBox .aitl .navigation > .titre, #zone_dataBox .aitl .actions > .titre, #zone_dataBox .aitl .aitl_page > .titre, #zone_dataBox .aitl .aitl_page.annonce > .titre, .dataBox .aitl .navigation > .titre, .dataBox .aitl .actions > .titre, .dataBox .aitl .aitl_page > .titre, .dataBox .aitl .aitl_page.annonce > .titre,
-#zone_dataBox .aitl .aitl_page.annonce .texte .titre, .dataBox .aitl .aitl_page.annonce .texte .titre,
-#zone_dataBox .aitl .menu, .dataBox .aitl .menu,
-#zone_dataBox .aitl input, #zone_dataBox .aitl textarea, #zone_dataBox .aitl select, .dataBox .aitl input, .dataBox .aitl textarea, .dataBox .aitl select,
-#zone_dataBox .aitl input::placeholder, #zone_dataBox .aitl textarea::placeholder, .dataBox .aitl input::placeholder, .dataBox .aitl textarea::placeholder,
-#zone_dataBox .aitl .aitl_page.nouvelle_annonce [id^="nouvelle_annonce_titre_"], #zone_dataBox .aitl .aitl_page.nouvelle_annonce [id^="nouvelle_annonce_titre_"] *, #zone_dataBox .aitl .aitl_page.nouvelle_annonce .nouvelle_annonce_texte textarea, #zone_dataBox .aitl .aitl_page.pilule_new [id^="nouvelle_pilule_quantite_"], #zone_dataBox .aitl .aitl_page.pilule_new [id^="nouvelle_pilule_quantite_"] *, #zone_dataBox .aitl .aitl_page.pilule_new [id^="nouvelle_pilule_prix_"], #zone_dataBox .aitl .aitl_page.pilule_new [id^="nouvelle_pilule_prix_"] *, #zone_dataBox .aitl .aitl_page.pilule_new [id^="nouvelle_pilule_nom_"], #zone_dataBox .aitl .aitl_page.pilule_new [id^="nouvelle_pilule_nom_"] *,
-#zone_dataBox .aitl button, #zone_dataBox .aitl input[type="button"], #zone_dataBox .aitl input[type="submit"], #zone_dataBox .aitl .bigValidInput, #zone_dataBox .aitl .aitl-submit-inline .bigValidInput, #zone_dataBox .aitl .bigValidInput.aitl-fixed-valid, #zone_dataBox .aitl .aitl_page.pilule_new .bigValidInput, #zone_dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button, .dataBox .aitl button, .dataBox .aitl input[type="button"], .dataBox .aitl input[type="submit"], .dataBox .aitl .bigValidInput, .dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button,
-#zone_dataBox .aitl .aitl_page.nouvelle_annonce .previewBox, .dataBox .aitl .aitl_page.nouvelle_annonce .previewBox{color:var(--aitl-texte) !important;}
-body#ingame .dataBox .message .zone_conversation .conversation .ligne1, body#ingame #zone_fiche #action_actuelle, body#ingame #zone_fiche #txt_credits, body#ingame .fakeToolTip, #liste_messages .content .message_titre, #liste_adresses .content li, #liste_contacts .content li, #liste_messages .content li,
-body#ingame [data-horny-native-white="1"]{color:var(--couleur-tertiaire, #fff) !important;}
+#dc-agenda-panel .dc-btn.secondary,
+#dc-agenda-panel .dc-file-label,
+.dc-agenda-share-btn.added {
+    color: var(--couleur-tertiaire) !important;
+}
+span.notif-number {
+    background: var(--couleur-tertiaire);
+}
+.dataBox .message .zone_conversation .conversation .ligne1 {
+    color: var(--couleur-tertiaire, #fff);
+}
+#zone_dataBox .aitl,
+.dataBox .aitl,
+#zone_dataBox .aitl .navigation,
+#zone_dataBox .aitl .actions,
+#zone_dataBox .aitl .principal,
+#zone_dataBox .aitl .principal .in,
+#zone_dataBox .aitl .aitl_page,
+.dataBox .aitl .navigation,
+.dataBox .aitl .actions,
+.dataBox .aitl .principal,
+.dataBox .aitl .principal .in,
+.dataBox .aitl .aitl_page,
+#zone_dataBox .aitl .principal .texte,
+.dataBox .aitl .principal .texte,
+#zone_dataBox .aitl .navigation > .titre,
+#zone_dataBox .aitl .actions > .titre,
+#zone_dataBox .aitl .aitl_page > .titre,
+#zone_dataBox .aitl .aitl_page.annonce > .titre,
+.dataBox .aitl .navigation > .titre,
+.dataBox .aitl .actions > .titre,
+.dataBox .aitl .aitl_page > .titre,
+.dataBox .aitl .aitl_page.annonce > .titre,
+#zone_dataBox .aitl .aitl_page.annonce .texte .titre,
+.dataBox .aitl .aitl_page.annonce .texte .titre,
+#zone_dataBox .aitl .menu,
+.dataBox .aitl .menu,
+#zone_dataBox .aitl input,
+#zone_dataBox .aitl textarea,
+#zone_dataBox .aitl select,
+.dataBox .aitl input,
+.dataBox .aitl textarea,
+.dataBox .aitl select,
+#zone_dataBox .aitl input::placeholder,
+#zone_dataBox .aitl textarea::placeholder,
+.dataBox .aitl input::placeholder,
+.dataBox .aitl textarea::placeholder,
+#zone_dataBox .aitl .aitl_page.nouvelle_annonce [id^="nouvelle_annonce_titre_"],
+#zone_dataBox .aitl .aitl_page.nouvelle_annonce [id^="nouvelle_annonce_titre_"] *,
+#zone_dataBox .aitl .aitl_page.nouvelle_annonce .nouvelle_annonce_texte textarea,
+#zone_dataBox .aitl .aitl_page.pilule_new [id^="nouvelle_pilule_quantite_"],
+#zone_dataBox .aitl .aitl_page.pilule_new [id^="nouvelle_pilule_quantite_"] *,
+#zone_dataBox .aitl .aitl_page.pilule_new [id^="nouvelle_pilule_prix_"],
+#zone_dataBox .aitl .aitl_page.pilule_new [id^="nouvelle_pilule_prix_"] *,
+#zone_dataBox .aitl .aitl_page.pilule_new [id^="nouvelle_pilule_nom_"],
+#zone_dataBox .aitl .aitl_page.pilule_new [id^="nouvelle_pilule_nom_"] *,
+#zone_dataBox .aitl button,
+#zone_dataBox .aitl input[type="button"],
+#zone_dataBox .aitl input[type="submit"],
+#zone_dataBox .aitl .bigValidInput,
+#zone_dataBox .aitl .aitl-submit-inline .bigValidInput,
+#zone_dataBox .aitl .bigValidInput.aitl-fixed-valid,
+#zone_dataBox .aitl .aitl_page.pilule_new .bigValidInput,
+#zone_dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button,
+.dataBox .aitl button,
+.dataBox .aitl input[type="button"],
+.dataBox .aitl input[type="submit"],
+.dataBox .aitl .bigValidInput,
+.dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button,
+#zone_dataBox .aitl .aitl_page.nouvelle_annonce .previewBox,
+.dataBox .aitl .aitl_page.nouvelle_annonce .previewBox {
+    color: var(--aitl-texte) !important;
+}
+body#ingame .dataBox .message .zone_conversation .conversation .ligne1,
+body#ingame #zone_fiche #action_actuelle,
+body#ingame #zone_fiche #txt_credits,
+body#ingame .fakeToolTip,
+#liste_messages .content .message_titre,
+#liste_adresses .content li,
+#liste_contacts .content li,
+#liste_messages .content li,
+body#ingame [data-horny-native-white="1"] {
+    color: var(--couleur-tertiaire, #fff) !important;
+}
 
 /* COULEUR DE FOND */
-#consulter_compte:hover, #creer_compte:hover, #fermer_compte:hover, .transfert .action2.link:hover, .transfert .action1.link:hover, #db_mes_achats1 .btnTxt.one-third:hover, #db_mes_achats2 .btnTxt.one-third:hover, .case_objet.btn_voir_plus.btnTxt:hover, #zone_carnet .btnTxt.selected, #zone_carnet .btnTxt:hover, #zone_carnet .infoAide:hover, #zone_messagerie .btnTxt.selected, #zone_messagerie .btnTxt:hover, #zone_messagerie #display_messagerie:hover, #zone_messagerie #display_messagerie.selected, #dc-carnet-agenda-button-v140:hover, #dc-carnet-agenda-button-v140.selected, .btnTxt[onclick*="changeMenu(this, '#resume_compte');"]:hover, .btnTxt[onclick*="changeMenu(this, '#inventaire_compte');"]:hover, .btnTxt[onclick*="changeMenu(this, '#credits_compte');"]:hover, .btnTxt[onclick*="closeDataBox('db_compte_bancaire');"]:hover, #transfert_pills .btnTxt:hover, #db_mes_achats1 .informations .btnTxt:hover, #stockInventaire.hover, #stockInventaire:hover, #stockInventaire.selected, #ciseauxInventaire.hover, #ciseauxInventaire.selected, #ciseauxInventaire:hover, #poubelleInventaire.hover, #poubelleInventaire:hover, #poubelleInventaire.selected, #statsInventaire.hover, #statsInventaire:hover, #statsInventaire.selected, #visiofwi_open:hover, #visiofwi_open.selected, #selecteur_local .label, #selecteur_postes .label, #gestion_poste .disponible, .couleur2:hover, #ingame #bandeau ul.menus ul li:hover,
-#dc-agenda-panel .dc-btn:not(.secondary), #dc-agenda-panel .dc-add-form button, #dc-agenda-panel .dc-todo-form button,
-#entreprise_selecteur #selecteur_gestion:not(.selected) > .label, #entreprise_selecteur #selecteur_options:not(.selected) > .label{color:var(--couleur-background) !important;}
-.btnTxt[id*="nm_edit_description_"]:hover, .grid_head_travail_logement .btn.link.infoAide.select, .grid_head_travail_logement .btn.link.infoAide:hover, #acc_carte_content, #db_group_dashboard, #db_wages.dataBox.focused.ui-draggable, #db_wages.dataBox.ui-draggable, .dataBox .head, #infoBox, .infoBoxFixed, #zone_chat .more:hover, #zone_chat .less:hover, #zone_dataBox .cercle_dashboard .historique .canWriteWall, .transfert .actions, #interface_achat.colorize, #zone_cases_achat .boutique_rp, .dataBox .message_nouveau .envoyer:hover, .dataBox .content:has(.aide_info.article_100), .dataBox .content:has(.aide_info[class*="article_"]), .dataBox .content:has(.aide_info.aide_admin), .dataBox .content:has(.aide_info.aide_credits), form .mediumSelectInputOptions, #db_mes_achats1 .objets_premium .nb_pilules, .deck_type_1 .deck_main, .deck_type_2 .deck_main, .deck_type_3 .deck_main, .deck_type_4 .deck_main, .deck_type_5 .deck_main, textarea[name^="comment_histo_"], #cercle_nav_slider > ul.nav_elt.historique > li:last-child, #batiment_gestion, #liste_stocks .logement_minimap, .dataBox[id^="db_message_"] .content, #zone_fiche #statistiques li .infos, #dc-carnet-agenda-panel-v140 button, #dc-carnet-agenda-modal-v140 button:not(.dc-agenda-color), #dc-carnet-agenda-day-modal-v140 button, #cercle_nav_slider > ul.nav_elt.historique > li:last-child, #batiment_gestion, #liste_stocks .logement_minimap,
-#dc-agenda-panel, #dc-agenda-panel .dc-day-modal,
+#consulter_compte:hover,
+#creer_compte:hover,
+#fermer_compte:hover,
+.transfert .action2.link:hover,
+.transfert .action1.link:hover,
+#db_mes_achats1 .btnTxt.one-third:hover,
+#db_mes_achats2 .btnTxt.one-third:hover,
+.case_objet.btn_voir_plus.btnTxt:hover,
+#zone_carnet .btnTxt.selected,
+#zone_carnet .btnTxt:hover,
+#zone_carnet .infoAide:hover,
+#zone_messagerie .btnTxt.selected,
+#zone_messagerie .btnTxt:hover,
+#zone_messagerie #display_messagerie:hover,
+#zone_messagerie #display_messagerie.selected,
+#dc-carnet-agenda-button-v140:hover,
+#dc-carnet-agenda-button-v140.selected,
+.btnTxt[onclick*="changeMenu(this, '#resume_compte');"]:hover,
+.btnTxt[onclick*="changeMenu(this, '#inventaire_compte');"]:hover,
+.btnTxt[onclick*="changeMenu(this, '#credits_compte');"]:hover,
+.btnTxt[onclick*="closeDataBox('db_compte_bancaire');"]:hover,
+#transfert_pills .btnTxt:hover,
+#db_mes_achats1 .informations .btnTxt:hover,
+#stockInventaire.hover,
+#stockInventaire:hover,
+#stockInventaire.selected,
+#ciseauxInventaire.hover,
+#ciseauxInventaire.selected,
+#ciseauxInventaire:hover,
+#poubelleInventaire.hover,
+#poubelleInventaire:hover,
+#poubelleInventaire.selected,
+#statsInventaire.hover,
+#statsInventaire:hover,
+#statsInventaire.selected,
+#visiofwi_open:hover,
+#visiofwi_open.selected,
+#selecteur_local .label,
+#selecteur_postes .label,
+#gestion_poste .disponible,
+.couleur2:hover,
+#ingame #bandeau ul.menus ul li:hover,
+#dc-agenda-panel .dc-btn:not(.secondary),
+#dc-agenda-panel .dc-add-form button,
+#dc-agenda-panel .dc-todo-form button,
+#entreprise_selecteur #selecteur_gestion:not(.selected) > .label,
+#entreprise_selecteur #selecteur_options:not(.selected) > .label {
+    color: var(--couleur-background) !important;
+}
+.btnTxt[id*="nm_edit_description_"]:hover,
+.grid_head_travail_logement .btn.link.infoAide.select,
+.grid_head_travail_logement .btn.link.infoAide:hover,
+#acc_carte_content,
+#db_group_dashboard,
+#db_wages.dataBox.focused.ui-draggable,
+#db_wages.dataBox.ui-draggable,
+.dataBox .head,
+#infoBox,
+.infoBoxFixed,
+#zone_chat .more:hover,
+#zone_chat .less:hover,
+#zone_dataBox .cercle_dashboard .historique .canWriteWall,
+.transfert .actions,
+#interface_achat.colorize,
+#zone_cases_achat .boutique_rp,
+.dataBox .message_nouveau .envoyer:hover,
+.dataBox .content:has(.aide_info.article_100),
+.dataBox .content:has(.aide_info[class*="article_"]),
+.dataBox .content:has(.aide_info.aide_admin),
+.dataBox .content:has(.aide_info.aide_credits),
+form .mediumSelectInputOptions,
+#db_mes_achats1 .objets_premium .nb_pilules,
+.deck_type_1 .deck_main,
+.deck_type_2 .deck_main,
+.deck_type_3 .deck_main,
+.deck_type_4 .deck_main,
+.deck_type_5 .deck_main,
+textarea[name^="comment_histo_"],
+#cercle_nav_slider > ul.nav_elt.historique > li:last-child,
+#batiment_gestion,
+#liste_stocks .logement_minimap,
+.dataBox[id^="db_message_"] .content,
+#zone_fiche #statistiques li .infos,
+#dc-carnet-agenda-panel-v140 button,
+#dc-carnet-agenda-modal-v140 button:not(.dc-agenda-color),
+#dc-carnet-agenda-day-modal-v140 button,
+#dc-agenda-panel,
+#dc-agenda-panel .dc-day-modal,
 #dc-agenda-toggle,
-#dc-agenda-panel input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), #dc-agenda-panel textarea, #dc-agenda-panel select,
+#dc-agenda-panel input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+#dc-agenda-panel textarea,
+#dc-agenda-panel select,
 #dc-agenda-panel .dc-add-form select option,
-form .longSelectInputOptions .enabled, form .mediumSelectInputOptions .enabled, form .variableSelectInputOptions .enabled{background:var(--couleur-background) !important;}
-.content:has(> form.message_nouveau), #db_crier_message.dataBox, #db_changement_infos_entreprise, #db_batiment_gestion_entreprise, #db_creation_poste_entreprise, #db_gestion_poste_entreprise, .dataBox[id^="db_fouille_meuble_"], .dataBox[id^="db_panneau_"], #db_mes_achats1, #db_mes_achats2, #db_actions_speciales, .dataBox[id^="db_rpbook"], #db_portable_device, #db_liste_prisonnier, #db_historique_cristaux, #db_imperial_data, .dataBox .close, .dataBox .reduce{background-color:var(--couleur-background) !important;}
-#zone_dataBox .aitl .navigation, #zone_dataBox .aitl .actions, #zone_dataBox .aitl .principal, #zone_dataBox .aitl .principal .in, #zone_dataBox .aitl .aitl_page, .dataBox .aitl .navigation, .dataBox .aitl .actions, .dataBox .aitl .principal, .dataBox .aitl .principal .in, .dataBox .aitl .aitl_page{background:linear-gradient(180deg, rgba(255,255,255,.055), transparent 38%), repeating-linear-gradient(90deg, rgba(255,255,255,.020) 0 1px, transparent 1px 5px), repeating-linear-gradient(0deg, rgba(0,0,0,.07) 0 1px, transparent 1px 6px), var(--aitl-panneau) !important;}
-#zone_dataBox .aitl .menu:hover, .dataBox .aitl .menu:hover,
-#zone_dataBox .aitl button:hover, #zone_dataBox .aitl input[type="button"]:hover, #zone_dataBox .aitl input[type="submit"]:hover, #zone_dataBox .aitl .bigValidInput:hover, #zone_dataBox .aitl .aitl-submit-inline .bigValidInput:hover, #zone_dataBox .aitl .bigValidInput.aitl-fixed-valid:hover, #zone_dataBox .aitl .aitl_page.pilule_new .bigValidInput:hover, #zone_dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button:hover, .dataBox .aitl button:hover, .dataBox .aitl .bigValidInput:hover, .dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button:hover{color:var(--aitl-fond) !important;}
-#zone_dataBox .aitl input, #zone_dataBox .aitl textarea, #zone_dataBox .aitl select, .dataBox .aitl input, .dataBox .aitl textarea, .dataBox .aitl select,
-#zone_dataBox .aitl .aitl_page.nouvelle_annonce .previewBox, .dataBox .aitl .aitl_page.nouvelle_annonce .previewBox{background:var(--aitl-champ) !important;}
-#zone_dataBox .aitl .aitl_page::-webkit-scrollbar-track, .dataBox .aitl .aitl_page::-webkit-scrollbar-track{background:var(--aitl-fond) !important;}
+form .longSelectInputOptions .enabled,
+form .mediumSelectInputOptions .enabled,
+form .variableSelectInputOptions .enabled {
+    background: var(--couleur-background) !important;
+}
+.content:has(> form.message_nouveau),
+#db_crier_message.dataBox,
+#db_changement_infos_entreprise,
+#db_batiment_gestion_entreprise,
+#db_creation_poste_entreprise,
+#db_gestion_poste_entreprise,
+.dataBox[id^="db_fouille_meuble_"],
+.dataBox[id^="db_panneau_"],
+#db_mes_achats1,
+#db_mes_achats2,
+#db_actions_speciales,
+.dataBox[id^="db_rpbook"],
+#db_portable_device,
+#db_liste_prisonnier,
+#db_historique_cristaux,
+#db_imperial_data,
+.dataBox .close,
+.dataBox .reduce {
+    background-color: var(--couleur-background) !important;
+}
+#zone_dataBox .aitl .navigation,
+#zone_dataBox .aitl .actions,
+#zone_dataBox .aitl .principal,
+#zone_dataBox .aitl .principal .in,
+#zone_dataBox .aitl .aitl_page,
+.dataBox .aitl .navigation,
+.dataBox .aitl .actions,
+.dataBox .aitl .principal,
+.dataBox .aitl .principal .in,
+.dataBox .aitl .aitl_page {
+    background: linear-gradient(180deg, rgba(255,255,255,.055), transparent 38%), repeating-linear-gradient(90deg, rgba(255,255,255,.020) 0 1px, transparent 1px 5px), repeating-linear-gradient(0deg, rgba(0,0,0,.07) 0 1px, transparent 1px 6px), var(--aitl-panneau) !important;
+}
+#zone_dataBox .aitl .menu:hover,
+.dataBox .aitl .menu:hover,
+#zone_dataBox .aitl button:hover,
+#zone_dataBox .aitl input[type="button"]:hover,
+#zone_dataBox .aitl input[type="submit"]:hover,
+#zone_dataBox .aitl .bigValidInput:hover,
+#zone_dataBox .aitl .aitl-submit-inline .bigValidInput:hover,
+#zone_dataBox .aitl .bigValidInput.aitl-fixed-valid:hover,
+#zone_dataBox .aitl .aitl_page.pilule_new .bigValidInput:hover,
+#zone_dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button:hover,
+.dataBox .aitl button:hover,
+.dataBox .aitl .bigValidInput:hover,
+.dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button:hover {
+    color: var(--aitl-fond) !important;
+}
+#zone_dataBox .aitl input,
+#zone_dataBox .aitl textarea,
+#zone_dataBox .aitl select,
+.dataBox .aitl input,
+.dataBox .aitl textarea,
+.dataBox .aitl select,
+#zone_dataBox .aitl .aitl_page.nouvelle_annonce .previewBox,
+.dataBox .aitl .aitl_page.nouvelle_annonce .previewBox {
+    background: var(--aitl-champ) !important;
+}
+#zone_dataBox .aitl .aitl_page::-webkit-scrollbar-track,
+.dataBox .aitl .aitl_page::-webkit-scrollbar-track {
+    background: var(--aitl-fond) !important;
+}
 
 /* BORDURES ET OMBRES */
-.dataBox .close, .dataBox .reduce{box-shadow:0 2rem 1rem -1rem inset var(--couleur-primaire) !important;}
-#acc_carte_content{box-shadow:15px 15px 75px inset var(--couleur-primaire), -15px -15px 75px inset var(--couleur-primaire) !important;}
-.dataBox .close, .dataBox .reduce{box-shadow:0 2rem 1rem .5rem inset var(--couleur-primaire);}
-ul.comments{border-left-color:var(--couleur-background) !important;}
-textarea[name^="comment_histo_"]{border-left:10px solid var(--couleur-background) !important;}
-.case_objet, #zone_messagerie #display_messagerie, #zone_carnet .btnTxt, #zone_messagerie .btnTxt, #zone_carnet .infoAide, #zone_chat #onglets_chat li.selected, .quete_tab.btnTxt, .quete_aide, #db_group_dashboard, #dc-carnet-agenda-button-v140,
+.dataBox .close,
+.dataBox .reduce {
+    box-shadow: 0 2rem 1rem -1rem inset var(--couleur-primaire) !important;
+}
+#acc_carte_content {
+    box-shadow: 15px 15px 75px inset var(--couleur-primaire), -15px -15px 75px inset var(--couleur-primaire) !important;
+}
+.dataBox .close,
+.dataBox .reduce {
+    box-shadow: 0 2rem 1rem .5rem inset var(--couleur-primaire);
+}
+ul.comments {
+    border-left-color: var(--couleur-background) !important;
+}
+textarea[name^="comment_histo_"] {
+    border-left: 10px solid var(--couleur-background) !important;
+}
+.case_objet,
+#zone_messagerie #display_messagerie,
+#zone_carnet .btnTxt,
+#zone_messagerie .btnTxt,
+#zone_carnet .infoAide,
+#zone_chat #onglets_chat li.selected,
+.quete_tab.btnTxt,
+.quete_aide,
+#db_group_dashboard,
+#dc-carnet-agenda-button-v140,
 #dc-agenda-panel,
-#dc-agenda-toggle{box-shadow:var(--ombre-neon) !important;}
-#zone_carnet .btnTxt.selected, #zone_carnet .btnTxt:hover, #zone_carnet .infoAide:hover, #zone_messagerie .btnTxt.selected, #zone_messagerie .btnTxt:hover, #zone_messagerie #display_messagerie:hover, #zone_messagerie #display_messagerie.selected, #dc-carnet-agenda-button-v140:hover, #dc-carnet-agenda-button-v140.selected,
-#dc-agenda-toggle:hover{box-shadow:var(--ombre-neon-sombre) !important;}
+#dc-agenda-toggle {
+    box-shadow: var(--ombre-neon) !important;
+}
+#zone_carnet .btnTxt.selected,
+#zone_carnet .btnTxt:hover,
+#zone_carnet .infoAide:hover,
+#zone_messagerie .btnTxt.selected,
+#zone_messagerie .btnTxt:hover,
+#zone_messagerie #display_messagerie:hover,
+#zone_messagerie #display_messagerie.selected,
+#dc-carnet-agenda-button-v140:hover,
+#dc-carnet-agenda-button-v140.selected,
+#dc-agenda-toggle:hover {
+    box-shadow: var(--ombre-neon-sombre) !important;
+}
 .btn_message_gradient,
 #acc_carte,
-body#ingame #zone_dataBox .dataBox.dataBox, body#ingame #zone_dataBox .dataBox.dataBox.focused, body#ingame .dataBox.dataBox.dataBox, #dc-fpl-modal.dc-fpl-modal{box-shadow:none !important;}
-.zone_conteneurs_displayed .conteneur .conteneur_content{border-color:var(--couleur-bordure-sombre);}
-textarea[name^="comment_histo_"]{border:none !important;}
-#zone_chat .more, .btnTxt{box-shadow:none;}
-#combat_menu > div:hover > svg, #zone_actions > div:hover > svg{border:1px solid #fff !important;}
-#dc-agenda-panel .dc-day-cell.today{box-shadow:inset 0 0 0 1px var(--couleur-primaire) !important;}
-#dc-agenda-panel .dc-upcoming-row:hover, #dc-agenda-panel .dc-cal-nav:hover, #dc-agenda-panel .dc-cal-today-btn:hover, #dc-agenda-panel .dc-add-btn:hover, #dc-agenda-panel .dc-btn.secondary:hover, #dc-agenda-panel .dc-file-label:hover, .dc-agenda-share-btn:hover{box-shadow:inset 0 0 5px var(--couleur-primaire) !important;}
-#zone_dataBox .aitl::before, .dataBox .aitl::before{border-color:var(--aitl-bordure) !important;}
-#zone_dataBox .aitl .aitl_page::-webkit-scrollbar-thumb, .dataBox .aitl .aitl_page::-webkit-scrollbar-thumb{border-color:var(--aitl-fond) !important;}
+body#ingame #zone_dataBox .dataBox.dataBox,
+body#ingame #zone_dataBox .dataBox.dataBox.focused,
+body#ingame .dataBox.dataBox.dataBox,
+#dc-fpl-modal.dc-fpl-modal {
+    box-shadow: none !important;
+}
+.zone_conteneurs_displayed .conteneur .conteneur_content {
+    border-color: var(--couleur-bordure-sombre);
+}
+textarea[name^="comment_histo_"] {
+    border: none !important;
+}
+#zone_chat .more,
+.btnTxt {
+    box-shadow: none;
+}
+#combat_menu > div:hover > svg,
+#zone_actions > div:hover > svg {
+    border: 1px solid #fff !important;
+}
+#dc-agenda-panel .dc-day-cell.today {
+    box-shadow: inset 0 0 0 1px var(--couleur-primaire) !important;
+}
+#dc-agenda-panel .dc-upcoming-row:hover,
+#dc-agenda-panel .dc-cal-nav:hover,
+#dc-agenda-panel .dc-cal-today-btn:hover,
+#dc-agenda-panel .dc-add-btn:hover,
+#dc-agenda-panel .dc-btn.secondary:hover,
+#dc-agenda-panel .dc-file-label:hover,
+.dc-agenda-share-btn:hover {
+    box-shadow: inset 0 0 5px var(--couleur-primaire) !important;
+}
+#zone_dataBox .aitl::before,
+.dataBox .aitl::before {
+    border-color: var(--aitl-bordure) !important;
+}
+#zone_dataBox .aitl .aitl_page::-webkit-scrollbar-thumb,
+.dataBox .aitl .aitl_page::-webkit-scrollbar-thumb {
+    border-color: var(--aitl-fond) !important;
+}
 
 /* FILTRES */
-#zone_travail .icon, #zone_chat .icon, #critere_selection .taille1, form .counter, form .bigValidInput, .stat_icone_soif, .stat_icone_faim, .stat_icone_cr, #infos_menu .book-place.selected .icon, #infos_menu .book-place:hover .icon, #zone_lightBox .lightBox .annuler, form div.cible .left, form div.sujet .left, #critere_selection td.selected, #critere_selection td:hover, #acc_groupe_1, #atelier_form .retour, #atelier_form .valider.link, #zone_rewardBox .footer .close, form .mediumSelectInput .right{filter:var(--filtre-icones) !important;}
-#fondVille1, #fondVille2, #fondVille3, #fondVille4, #fondMaison1, #fondMaison2, #fondMaison3, #fondImmeuble1, #fondImmeuble2, #fondImmeuble3, #fondMort, #fondOI, #fondEntreprise, #fondVide, #fondSouterrain{filter:var(--filtre-fonds) !important;}
-#dc-agenda-panel .dc-btn:not(.secondary):hover, #dc-agenda-panel .dc-add-form button:hover, #dc-agenda-panel .dc-todo-form button:hover{filter:brightness(1.12);}
+#zone_travail .icon,
+#zone_chat .icon,
+#critere_selection .taille1,
+form .counter,
+form .bigValidInput,
+.stat_icone_soif,
+.stat_icone_faim,
+.stat_icone_cr,
+#infos_menu .book-place.selected .icon,
+#infos_menu .book-place:hover .icon,
+#zone_lightBox .lightBox .annuler,
+form div.cible .left,
+form div.sujet .left,
+#critere_selection td.selected,
+#critere_selection td:hover,
+#acc_groupe_1,
+#atelier_form .retour,
+#atelier_form .valider.link,
+#zone_rewardBox .footer .close,
+form .mediumSelectInput .right {
+    filter: var(--filtre-icones) !important;
+}
+#fondVille1,
+#fondVille2,
+#fondVille3,
+#fondVille4,
+#fondMaison1,
+#fondMaison2,
+#fondMaison3,
+#fondImmeuble1,
+#fondImmeuble2,
+#fondImmeuble3,
+#fondMort,
+#fondOI,
+#fondEntreprise,
+#fondVide,
+#fondSouterrain {
+    filter: var(--filtre-fonds) !important;
+}
+#dc-agenda-panel .dc-btn:not(.secondary):hover,
+#dc-agenda-panel .dc-add-form button:hover,
+#dc-agenda-panel .dc-todo-form button:hover {
+    filter: brightness(1.12);
+}
 #db_gestion_poste_entreprise #zone_postes .poste :is(.decor1, .decor2, .decor3),
 body#ingame .deck_type_3::before,
-form div.cible .left, form div.sujet .left{filter:var(--filtre-icones, none) !important;}
+form div.cible .left,
+form div.sujet .left {
+    filter: var(--filtre-icones, none) !important;
+}
 
 /* IMAGES ET DÉCORS */
-#zone_quete{background:var(--img-quete) 0 0 / contain no-repeat;}
-#modif_stocks_form{background:var(--img-stock) 0 0 no-repeat;}
-#loader{background-image:var(--img-loader) !important;}
-#zone_chat_bg{background:var(--img-chat) !important;}
-#zone_droite > .grid > .grid.top{background:var(--img-zone-droite) 0 0 / contain no-repeat;}
-#zone_gauche_inventaire{background:var(--img-inventaire) 0 0 / contain no-repeat;}
-.hologram img{content:var(--img-hologramme);}
-#liste_stocks .stock{background:url(https://i.imgur.com/Oj3vEKj.png) 0 0 no-repeat;}
-#atelier_form{background:url(https://i.imgur.com/0emEAAm.png) 0 0 no-repeat;}
-body#ingame .deck_type_3::before{background:url("https://www.dreadcast.net/images/fr/design/box9_fond_0.png") 0 0 repeat;}
-form div.cible .left, form div.sujet .left{background-image:var(--dc-img-champtexte-bords, url("https://www.dreadcast.net/images/fr/design/champtexte_bords.png")) !important;}
+#zone_quete {
+    background: var(--img-quete) 0 0 / contain no-repeat;
+}
+#modif_stocks_form {
+    background: var(--img-stock) 0 0 no-repeat;
+}
+#loader {
+    background-image: var(--img-loader) !important;
+}
+#zone_chat_bg {
+    background: var(--img-chat) !important;
+}
+#zone_droite > .grid > .grid.top {
+    background: var(--img-zone-droite) 0 0 / contain no-repeat;
+}
+#zone_gauche_inventaire {
+    background: var(--img-inventaire) 0 0 / contain no-repeat;
+}
+.hologram img {
+    content: var(--img-hologramme);
+}
+#liste_stocks .stock {
+    background: url(https://i.imgur.com/Oj3vEKj.png) 0 0 no-repeat;
+}
+#atelier_form {
+    background: url(https://i.imgur.com/0emEAAm.png) 0 0 no-repeat;
+}
+body#ingame .deck_type_3::before {
+    background: url("https://www.dreadcast.net/images/fr/design/box9_fond_0.png") 0 0 repeat;
+}
+form div.cible .left,
+form div.sujet .left {
+    background-image: var(--dc-img-champtexte-bords, url("https://www.dreadcast.net/images/fr/design/champtexte_bords.png")) !important;
+}
 
 /* TYPOGRAPHIE */
-#zone_gauche_inventaire{font:.7rem Arial, sans-serif;}
-#zone_fiche #txt_pseudo, #quete_titre_texte,
-#zone_dataBox .aitl, .dataBox .aitl{font-family:var(--police-interface);}
-#dc-agenda-panel, #dc-agenda-panel .dc-day-modal,
+#zone_gauche_inventaire {
+    font: .7rem Arial, sans-serif;
+}
+#zone_fiche #txt_pseudo,
+#quete_titre_texte,
+#zone_dataBox .aitl,
+.dataBox .aitl {
+    font-family: var(--police-interface);
+}
+#dc-agenda-panel,
+#dc-agenda-panel .dc-day-modal,
 #dc-agenda-toggle,
-.dc-agenda-share-btn{font-family:var(--police-interface) !important;}
-body#ingame, body#ingame :is(input, textarea, select, option, button), body#ingame :is(p, a, label, li, td, th, h1, h2, h3, h4, h5, h6, blockquote, pre, small, strong, em, b, i), body#ingame :is(.dataBox, .zone_conversation, .conversation, .message, .contenu, .ligne1, .ligne2, .titre, .description){font-family:var(--police-interface, Geneva, Verdana, sans-serif) !important;}
+.dc-agenda-share-btn {
+    font-family: var(--police-interface) !important;
+}
+body#ingame,
+body#ingame :is(input, textarea, select, option, button),
+body#ingame :is(p, a, label, li, td, th, h1, h2, h3, h4, h5, h6, blockquote, pre, small, strong, em, b, i),
+body#ingame :is(.dataBox, .zone_conversation, .conversation, .message, .contenu, .ligne1, .ligne2, .titre, .description) {
+    font-family: var(--police-interface, Geneva, Verdana, sans-serif) !important;
+}
 
 /* AJUSTEMENTS */
 #zone_quete,
 #modif_stocks_form,
-body#ingame .deck_type_3::before{position:absolute;}
-#zone_quete{bottom:-13%;}
-#zone_quete{left:2%;}
-#zone_quete{width:100%;}
-#zone_quete{height:18%;}
-#zone_quete{padding:12% 0 0 49%;}
-#zone_quete{box-sizing:border-box;}
-#zone_quete{line-height:1.4rem;}
-#zone_quete{font-size:min(1.1rem, 14px);}
-#modif_stocks_form{top:-80px;}
-#modif_stocks_form{left:48px;}
-#modif_stocks_form{width:519px;}
-#modif_stocks_form{height:546px;}
-#zone_chat_bg{background-size:cover !important;}
+body#ingame .deck_type_3::before {
+    position: absolute;
+}
+#zone_quete {
+    bottom: -13%;
+}
+#zone_quete {
+    left: 2%;
+}
+#zone_quete {
+    width: 100%;
+}
+#zone_quete {
+    height: 18%;
+}
+#zone_quete {
+    padding: 12% 0 0 49%;
+}
+#zone_quete {
+    box-sizing: border-box;
+}
+#zone_quete {
+    line-height: 1.4rem;
+}
+#zone_quete {
+    font-size: min(1.1rem, 14px);
+}
+#modif_stocks_form {
+    top: -80px;
+}
+#modif_stocks_form {
+    left: 48px;
+}
+#modif_stocks_form {
+    width: 519px;
+}
+#modif_stocks_form {
+    height: 546px;
+}
+#zone_chat_bg {
+    background-size: cover !important;
+}
 #zone_droite > .grid > .grid.top,
-body#ingame .deck_type_3{position:relative;}
+body#ingame .deck_type_3 {
+    position: relative;
+}
 #zone_droite > .grid > .grid.top,
-#zone_gauche_inventaire{height:100%;}
-#zone_droite > .grid > .grid.top{max-height:100%;}
-#zone_droite > .grid > .grid.top{display:grid;}
-#zone_droite > .grid > .grid.top{grid-template-columns:48% 50%;}
-#zone_droite > .grid > .grid.top{grid-gap:2%;}
-#zone_gauche_inventaire{text-transform:uppercase;}
-#zone_rewardBox .header{background:var(--dc-img-reward-box-background) 0 0 no-repeat !important;}
-#zone_rewardBox .main{background:var(--dc-img-reward-box-background) -870px 0 repeat-y !important;}
-#zone_rewardBox .footer{background:var(--dc-img-reward-box-background) -435px 0 no-repeat !important;}
-#zone_rewardBox .competences .icone{background-image:var(--dc-img-reward-box-icons) !important;}
-#dc-carnet-agenda-panel-v140, #dc-carnet-agenda-modal-v140 .dc-agenda-modal-box, #dc-carnet-agenda-day-modal-v140 .dc-agenda-modal-box{background:#1c1c1c !important;}
-.evilBox{background:#04040421;}
-.inventaire_content #statsInventaire, .dataBox.dbtype1, #stockInventaire.selected,
-body#ingame .deck_type_3{background:none !important;}
-#dc-carnet-agenda-panel-v140 .dc-agenda-day:hover{background:rgb(255 255 255 / 11%);}
-#zone_rewardBox .label, #zone_rewardBox .competences{background:none;}
-#ciseauxInventaire, #poubelleInventaire{width:7%;}
-#statsInventaire, #stockInventaire{left:88% !important;}
-#zone_fiche #txt_pseudo, #quete_titre_texte{font-size:1rem;}
-.quete_aide{top:15px;}
-.quete_aide{left:-90px;}
-.quete_aide{margin:6px 0;}
-.quete_aide{padding:2px 4px;}
-.quete_aide{font-weight:700;}
-.quete_aide{text-align:center;}
-.quete_aide{cursor:pointer;}
-[data-tab="quete_missions"], [data-tab="quete_accomplissements"]{top:7px;}
-[data-tab="quete_missions"], [data-tab="quete_accomplissements"]{left:-25px;}
-#combat_menu > div:hover > svg, #zone_actions > div:hover > svg{background:#E3E3E3 !important;}
-div[id^="db_message_"] .contenu, div[id^="db_message_"] div[id^="convers_"], #zone_dataBox .livreRP .livremessage, #liste_prisonniers td{background:rgba(0, 0, 0, 0.3) none !important;}
-#dc-agenda-panel input::placeholder, #dc-agenda-panel textarea::placeholder{opacity:.55;}
-.dc-agenda-share-btn.added{opacity:.7;}
-#zone_dataBox .aitl .aitl_page.annonce .texte .titre, .dataBox .aitl .aitl_page.annonce .texte .titre{background:transparent !important;}
-#zone_dataBox .aitl input::placeholder, #zone_dataBox .aitl textarea::placeholder, .dataBox .aitl input::placeholder, .dataBox .aitl textarea::placeholder{opacity:.6;}
-#zone_dataBox .aitl .aitl_page.nouvelle_annonce .previewBox b, #zone_dataBox .aitl .aitl_page.nouvelle_annonce .previewBox i, #zone_dataBox .aitl .aitl_page.nouvelle_annonce .previewBox .parsed-title, #zone_dataBox .aitl .aitl_page.nouvelle_annonce .previewBox .parsed-center, .dataBox .aitl .aitl_page.nouvelle_annonce .previewBox b, .dataBox .aitl .aitl_page.nouvelle_annonce .previewBox i{color:inherit;}
-body#ingame .deck_type_3{isolation:isolate;}
-body#ingame .deck_type_3::before{content:"";}
-body#ingame .deck_type_3::before{inset:0;}
-body#ingame .deck_type_3::before{z-index:-1;}
-body#ingame .deck_type_3::before{pointer-events:none;}
-#ingame #bandeau ul.menus li ul{height:auto !important;}
-#ingame #bandeau ul.menus li ul{max-height:none !important;}
-#ingame #bandeau ul.menus li ul{min-height:0 !important;}
-#ingame #bandeau ul.menus li ul{background:#000 !important;}
-#ingame #bandeau ul.menus li ul{background-color:#000 !important;}
-#ingame #bandeau ul.menus li ul{overflow:visible !important;}
-#zone_messagerie .icon.red svg, .icon.red[onclick*="display_messagerie"] svg{fill:var(--couleur-alerte, #d9534f) !important;}
-form div.cible .left, form div.sujet .left{width:70px !important;}
-form div.cible .left, form div.sujet .left{background-repeat:no-repeat !important;}
-form div.cible .left{background-position:0 0 !important;}
-form div.sujet .left{background-position:0 -23px !important;}
-
+#zone_gauche_inventaire {
+    height: 100%;
+}
+#zone_droite > .grid > .grid.top {
+    max-height: 100%;
+}
+#zone_droite > .grid > .grid.top {
+    display: grid;
+}
+#zone_droite > .grid > .grid.top {
+    grid-template-columns: 48% 50%;
+}
+#zone_droite > .grid > .grid.top {
+    grid-gap: 2%;
+}
+#zone_gauche_inventaire {
+    text-transform: uppercase;
+}
+#zone_rewardBox .header {
+    background: var(--dc-img-reward-box-background) 0 0 no-repeat !important;
+}
+#zone_rewardBox .main {
+    background: var(--dc-img-reward-box-background) -870px 0 repeat-y !important;
+}
+#zone_rewardBox .footer {
+    background: var(--dc-img-reward-box-background) -435px 0 no-repeat !important;
+}
+#zone_rewardBox .competences .icone {
+    background-image: var(--dc-img-reward-box-icons) !important;
+}
+#dc-carnet-agenda-panel-v140,
+#dc-carnet-agenda-modal-v140 .dc-agenda-modal-box,
+#dc-carnet-agenda-day-modal-v140 .dc-agenda-modal-box {
+    background: #1c1c1c !important;
+}
+.evilBox {
+    background: #04040421;
+}
+.inventaire_content #statsInventaire,
+.dataBox.dbtype1,
+#stockInventaire.selected,
+body#ingame .deck_type_3 {
+    background: none !important;
+}
+#dc-carnet-agenda-panel-v140 .dc-agenda-day:hover {
+    background: rgb(255 255 255 / 11%);
+}
+#zone_rewardBox .label,
+#zone_rewardBox .competences {
+    background: none;
+}
+#ciseauxInventaire,
+#poubelleInventaire {
+    width: 7%;
+}
+#statsInventaire,
+#stockInventaire {
+    left: 88% !important;
+}
+#zone_fiche #txt_pseudo,
+#quete_titre_texte {
+    font-size: 1rem;
+}
+.quete_aide {
+    top: 15px;
+}
+.quete_aide {
+    left: -90px;
+}
+.quete_aide {
+    margin: 6px 0;
+}
+.quete_aide {
+    padding: 2px 4px;
+}
+.quete_aide {
+    font-weight: 700;
+}
+.quete_aide {
+    text-align: center;
+}
+.quete_aide {
+    cursor: pointer;
+}
+[data-tab="quete_missions"],
+[data-tab="quete_accomplissements"] {
+    top: 7px;
+}
+[data-tab="quete_missions"],
+[data-tab="quete_accomplissements"] {
+    left: -25px;
+}
+#combat_menu > div:hover > svg,
+#zone_actions > div:hover > svg {
+    background: #E3E3E3 !important;
+}
+div[id^="db_message_"] .contenu,
+div[id^="db_message_"] div[id^="convers_"],
+#zone_dataBox .livreRP .livremessage,
+#liste_prisonniers td {
+    background: rgba(0, 0, 0, 0.3) none !important;
+}
+#dc-agenda-panel input::placeholder,
+#dc-agenda-panel textarea::placeholder {
+    opacity: .55;
+}
+.dc-agenda-share-btn.added {
+    opacity: .7;
+}
+#zone_dataBox .aitl .aitl_page.annonce .texte .titre,
+.dataBox .aitl .aitl_page.annonce .texte .titre {
+    background: transparent !important;
+}
+#zone_dataBox .aitl input::placeholder,
+#zone_dataBox .aitl textarea::placeholder,
+.dataBox .aitl input::placeholder,
+.dataBox .aitl textarea::placeholder {
+    opacity: .6;
+}
+#zone_dataBox .aitl .aitl_page.nouvelle_annonce .previewBox b,
+#zone_dataBox .aitl .aitl_page.nouvelle_annonce .previewBox i,
+#zone_dataBox .aitl .aitl_page.nouvelle_annonce .previewBox .parsed-title,
+#zone_dataBox .aitl .aitl_page.nouvelle_annonce .previewBox .parsed-center,
+.dataBox .aitl .aitl_page.nouvelle_annonce .previewBox b,
+.dataBox .aitl .aitl_page.nouvelle_annonce .previewBox i {
+    color: inherit;
+}
+body#ingame .deck_type_3 {
+    isolation: isolate;
+}
+body#ingame .deck_type_3::before {
+    content: "";
+}
+body#ingame .deck_type_3::before {
+    inset: 0;
+}
+body#ingame .deck_type_3::before {
+    z-index: -1;
+}
+body#ingame .deck_type_3::before {
+    pointer-events: none;
+}
+#ingame #bandeau ul.menus li ul {
+    height: auto !important;
+}
+#ingame #bandeau ul.menus li ul {
+    max-height: none !important;
+}
+#ingame #bandeau ul.menus li ul {
+    min-height: 0 !important;
+}
+#ingame #bandeau ul.menus li ul {
+    background: #000 !important;
+}
+#ingame #bandeau ul.menus li ul {
+    background-color: #000 !important;
+}
+#ingame #bandeau ul.menus li ul {
+    overflow: visible !important;
+}
+#zone_messagerie .icon.red svg,
+.icon.red[onclick*="display_messagerie"] svg {
+    fill: var(--couleur-alerte, #d9534f) !important;
+}
+form div.cible .left,
+form div.sujet .left {
+    width: 70px !important;
+}
+form div.cible .left,
+form div.sujet .left {
+    background-repeat: no-repeat !important;
+}
+form div.cible .left {
+    background-position: 0 0 !important;
+}
+form div.sujet .left {
+    background-position: 0 -23px !important;
+}
