@@ -1138,3 +1138,14 @@ body#ingame .dataBox.dataBox.dataBox,
 .icon.red[onclick*="display_messagerie"] svg {
     fill: var(--couleur-alerte, #d9534f) !important;
 }
+
+/* Bandeaux Cible et Sujet : sprite natif recoloré par le filtre Horny. */
+form div.cible .left,
+form div.sujet .left {
+    width: 70px !important;
+    background-image: var(--dc-img-champtexte-bords, url("https://www.dreadcast.net/images/fr/design/champtexte_bords.png")) !important;
+    background-repeat: no-repeat !important;
+    filter: var(--filtre-icones, none) !important;
+}
+form div.cible .left { background-position: 0 0 !important; }
+form div.sujet .left { background-position: 0 -23px !important; }
