@@ -664,7 +664,7 @@ div[id^="db_message_"] div[id^="convers_"],
 }
 
 .dataBox .message .zone_conversation .conversation .ligne1 {
-    color: #fff;
+    color: var(--couleur-tertiaire, #fff);
 }
 
 /* ==============================================================
@@ -1149,3 +1149,21 @@ form div.sujet .left {
 }
 form div.cible .left { background-position: 0 0 !important; }
 form div.sujet .left { background-position: 0 -23px !important; }
+
+/* ==============================================================
+   HORNY — TYPOGRAPHIE GLOBALE ET TEXTES BLANCS NATIFS
+   =============================================================== */
+/* Les éléments de texte héritent de la police choisie. Les polices
+   d'icônes (Font Awesome, Material Icons, etc.) sont préservées. */
+body#ingame,
+body#ingame :is(input, textarea, select, option, button),
+body#ingame :is(p, a, label, li, td, th, h1, h2, h3, h4, h5, h6,
+                blockquote, pre, small, strong, em, b, i),
+body#ingame :is(.dataBox, .zone_conversation, .conversation, .message,
+                .contenu, .ligne1, .ligne2, .titre, .description) {
+    font-family: var(--police-interface, Geneva, Verdana, sans-serif) !important;
+}
+/* Corrige les textes explicitement blancs repérés dans le thème. */
+body#ingame .dataBox .message .zone_conversation .conversation .ligne1 {
+    color: var(--couleur-tertiaire, #fff) !important;
+}
