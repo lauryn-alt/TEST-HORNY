@@ -1168,8 +1168,6 @@ form div.sujet .left {
     background-position: 0 -23px !important;
 }
 
-
-
 /* ===== HORNY : COMPATIBILITÉ AITL NATIF (sans AITL Mémoire) ===== */
 body#ingame #zone_dataBox .aitl .bigValidInput[data-horny-aitl-label],
 body#ingame .dataBox .aitl .bigValidInput[data-horny-aitl-label] {
@@ -1193,6 +1191,7 @@ body#ingame .dataBox .aitl .bigValidInput[data-horny-aitl-label] {
     opacity: 1 !important;
     visibility: visible !important;
     cursor: pointer !important;
+    font-weight : bold;
 }
 body#ingame #zone_dataBox .aitl .bigValidInput[data-horny-aitl-label]:hover,
 body#ingame .dataBox .aitl .bigValidInput[data-horny-aitl-label]:hover {
