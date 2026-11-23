@@ -909,9 +909,25 @@ form div.sujet .left {
 }
 body#ingame,
 body#ingame :is(input, textarea, select, option, button),
-body#ingame :is(p, a, label, li, td, th, h1, h2, h3, h4, h5, h6, blockquote, pre, small, strong, em, b, i),
+body#ingame :is(p, a, label, li, td, th, h1, h2, h3, h4, h5, h6, blockquote, pre, small, strong, em, b, i:not(.fa):not(.fas):not(.far):not(.fab):not([class^="fa-"]):not([class*=" fa-"])),
 body#ingame :is(.dataBox, .zone_conversation, .conversation, .message, .contenu, .ligne1, .ligne2, .titre, .description) {
     font-family: var(--police-interface, Geneva, Verdana, sans-serif) !important;
+}
+
+
+/* Exclusions typographiques : icônes de l’inventaire et Font Awesome.
+   Les libellés Messages, Nouveau, Contacts et Adresses restent personnalisables. */
+body#ingame :is(#ciseauxInventaire, #poubelleInventaire, #statsInventaire, #stockInventaire),
+body#ingame :is(#ciseauxInventaire, #poubelleInventaire, #statsInventaire, #stockInventaire) * {
+    font-family: Arial, sans-serif !important;
+}
+body#ingame i.fas,
+body#ingame i.far,
+body#ingame i.fa {
+    font-family: "Font Awesome 5 Free", "Font Awesome 6 Free" !important;
+}
+body#ingame i.fab {
+    font-family: "Font Awesome 5 Brands", "Font Awesome 6 Brands" !important;
 }
 
 /* AJUSTEMENTS */
