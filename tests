@@ -1143,3 +1143,20 @@ form div.sujet .left {
     background-position: 0 -23px !important;
 }
 
+
+
+/* =============================================================
+   AITL NATIF - restauration du sprite des boutons de validation
+   Conserve le changement de couleur via --dc-img-boutons et
+   le filtre d'icones Horny. Ne modifie ni le texte ni les clics.
+   ============================================================= */
+#zone_dataBox .aitl form .bigValidInput,
+.dataBox .aitl form .bigValidInput {
+    background-image: var(--dc-img-boutons, url("https://www.dreadcast.net/images/fr/design/boutons/boutons.png")) !important;
+    background-position: -97px -145px !important;
+    background-repeat: no-repeat !important;
+}
+#zone_dataBox .aitl form .bigValidInput:hover,
+.dataBox .aitl form .bigValidInput:hover {
+    background-position: -97px -174px !important;
+}
