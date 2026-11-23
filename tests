@@ -390,7 +390,6 @@ body#ingame .deck_type_4 {
 #zone_dataBox .cercle_dashboard .nav_elts,
 #zone_dataBox .cercle_dashboard .navigation li,
 .btnTxt,
-#menu_actions .action_perso .inset_action_perso,
 #zone_carnet .btnTxt,
 #zone_messagerie .btnTxt,
 #zone_messagerie #display_messagerie,
@@ -656,7 +655,8 @@ textarea[name^="comment_histo_"],
 form .longSelectInputOptions .enabled,
 form .mediumSelectInputOptions .enabled,
 form .variableSelectInputOptions .enabled,
-.turn_rank {
+.turn_rank,
+#menu_actions .action_perso .inset_action_perso,{
     background: var(--couleur-background) !important;
 }
 .content:has(> form.message_nouveau),
