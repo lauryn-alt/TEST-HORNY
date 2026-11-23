@@ -656,7 +656,7 @@ form .longSelectInputOptions .enabled,
 form .mediumSelectInputOptions .enabled,
 form .variableSelectInputOptions .enabled,
 .turn_rank,
-#menu_actions .action_perso .inset_action_perso,{
+#menu_actions .action_perso .inset_action_perso {
     background: var(--couleur-background) !important;
 }
 .content:has(> form.message_nouveau),
