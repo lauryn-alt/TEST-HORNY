@@ -1169,77 +1169,33 @@ form div.sujet .left {
 }
 
 
-/* ================================================================
-   HORNY — COMPATIBILITÉ AITL NATIF (sans AITL Mémoire)
-   Les boutons du jeu sont des DIV vides, leur texte était dessiné
-   dans une image. On recrée les libellés sans modifier les onclick.
-   ================================================================ */
 
-/* Ne jamais appliquer le sprite générique des formulaires aux
-   boutons AITL : il masque leur libellé natif. */
-body#ingame #zone_dataBox .aitl form .bigValidInput,
-body#ingame .dataBox .aitl form .bigValidInput {
+/* ===== HORNY : COMPATIBILITÉ AITL NATIF (sans AITL Mémoire) ===== */
+body#ingame #zone_dataBox .aitl .bigValidInput[data-horny-aitl-label],
+body#ingame .dataBox .aitl .bigValidInput[data-horny-aitl-label] {
     background-image: none !important;
-    background-color: var(--aitl-bouton, var(--couleur-secondaire, #354235)) !important;
+    background-color: var(--aitl-bouton, var(--couleur-secondaire)) !important;
     filter: none !important;
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
-    vertical-align: middle !important;
     box-sizing: border-box !important;
-    min-width: 105px !important;
-    min-height: 31px !important;
+    min-width: 110px !important;
+    min-height: 32px !important;
     padding: 5px 14px !important;
-    border: 1px solid var(--couleur-primaire, #95bb41) !important;
-    border-radius: 3px !important;
+    border: 1px solid var(--couleur-primaire) !important;
     color: var(--aitl-texte, #fff) !important;
-    font: 700 12px var(--police-interface, Geneva, Verdana, sans-serif) !important;
+    font-weight: 700 !important;
+    font-size: 12px !important;
+    line-height: 20px !important;
+    text-indent: 0 !important;
     text-align: center !important;
-    text-shadow: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
     cursor: pointer !important;
-    opacity: 1 !important;
-    visibility: visible !important;
 }
-
-/* L'AITL original n'insère aucun texte dans ces DIV. */
-body#ingame #zone_dataBox .aitl .aitl_page.nouvelle_annonce .bigValidInput:empty::after,
-body#ingame .dataBox .aitl .aitl_page.nouvelle_annonce .bigValidInput:empty::after {
-    content: "POSTER" !important;
-}
-body#ingame #zone_dataBox .aitl .aitl_page.pilule_new .bigValidInput:empty::after,
-body#ingame .dataBox .aitl .aitl_page.pilule_new .bigValidInput:empty::after {
-    content: "VALIDER" !important;
-}
-/* Autres formulaires AITL natifs éventuels. */
-body#ingame #zone_dataBox .aitl form .bigValidInput:empty:not(.aitl-fixed-valid)::after,
-body#ingame .dataBox .aitl form .bigValidInput:empty:not(.aitl-fixed-valid)::after {
-    color: inherit;
-    font: inherit;
-    line-height: 1.2;
-    visibility: visible !important;
-    opacity: 1 !important;
-    pointer-events: none;
-}
-body#ingame #zone_dataBox .aitl form .bigValidInput:hover,
-body#ingame .dataBox .aitl form .bigValidInput:hover {
-    background-color: var(--aitl-bouton-survol, var(--couleur-primaire, #95bb41)) !important;
+body#ingame #zone_dataBox .aitl .bigValidInput[data-horny-aitl-label]:hover,
+body#ingame .dataBox .aitl .bigValidInput[data-horny-aitl-label]:hover {
+    background-color: var(--aitl-bouton-survol, var(--couleur-primaire)) !important;
     color: var(--aitl-texte, #fff) !important;
-}
-
-/* Conserver le texte des champs AITL, même lorsque le jeu injecte
-   un style inline noir ou le marquage de couleur du thème. */
-body#ingame #zone_dataBox .aitl :is(input:not([type="checkbox"]):not([type="radio"]), textarea, select),
-body#ingame .dataBox .aitl :is(input:not([type="checkbox"]):not([type="radio"]), textarea, select) {
-    color: var(--aitl-texte, #fff) !important;
-    caret-color: var(--aitl-texte, #fff) !important;
-}
-
-/* Préserver les liens et titres des écrans AITL natifs. */
-body#ingame #zone_dataBox .aitl .principal .texte,
-body#ingame .dataBox .aitl .principal .texte {
-    color: var(--aitl-texte, #fff) !important;
-}
-body#ingame #zone_dataBox .aitl .principal .texte :is(a, .link),
-body#ingame .dataBox .aitl .principal .texte :is(a, .link) {
-    color: var(--aitl-lien, var(--couleur-primaire, #95bb41)) !important;
 }
