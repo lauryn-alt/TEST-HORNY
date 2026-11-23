@@ -295,15 +295,10 @@ body#ingame #combat_turn_order {
 #zone_dataBox .aitl button,
 #zone_dataBox .aitl input[type="button"],
 #zone_dataBox .aitl input[type="submit"],
-#zone_dataBox .aitl .bigValidInput,
-#zone_dataBox .aitl .aitl-submit-inline .bigValidInput,
-#zone_dataBox .aitl .bigValidInput.aitl-fixed-valid,
-#zone_dataBox .aitl .aitl_page.pilule_new .bigValidInput,
 #zone_dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button,
 .dataBox .aitl button,
 .dataBox .aitl input[type="button"],
 .dataBox .aitl input[type="submit"],
-.dataBox .aitl .bigValidInput,
 .dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button,
 #zone_dataBox .aitl .aitl_page.nouvelle_annonce .previewBox,
 .dataBox .aitl .aitl_page.nouvelle_annonce .previewBox {
@@ -356,13 +351,8 @@ body#ingame #combat_turn_order {
 #zone_dataBox .aitl button:hover,
 #zone_dataBox .aitl input[type="button"]:hover,
 #zone_dataBox .aitl input[type="submit"]:hover,
-#zone_dataBox .aitl .bigValidInput:hover,
-#zone_dataBox .aitl .aitl-submit-inline .bigValidInput:hover,
-#zone_dataBox .aitl .bigValidInput.aitl-fixed-valid:hover,
-#zone_dataBox .aitl .aitl_page.pilule_new .bigValidInput:hover,
 #zone_dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button:hover,
 .dataBox .aitl button:hover,
-.dataBox .aitl .bigValidInput:hover,
 .dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button:hover {
     background: var(--aitl-bouton-survol) !important;
 }
@@ -451,15 +441,10 @@ button.text_valider.transition3s {
 #zone_dataBox .aitl button,
 #zone_dataBox .aitl input[type="button"],
 #zone_dataBox .aitl input[type="submit"],
-#zone_dataBox .aitl .bigValidInput,
-#zone_dataBox .aitl .aitl-submit-inline .bigValidInput,
-#zone_dataBox .aitl .bigValidInput.aitl-fixed-valid,
-#zone_dataBox .aitl .aitl_page.pilule_new .bigValidInput,
 #zone_dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button,
 .dataBox .aitl button,
 .dataBox .aitl input[type="button"],
 .dataBox .aitl input[type="submit"],
-.dataBox .aitl .bigValidInput,
 .dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button {
     background: var(--aitl-bouton) !important;
 }
@@ -553,15 +538,10 @@ span.notif-number {
 #zone_dataBox .aitl button,
 #zone_dataBox .aitl input[type="button"],
 #zone_dataBox .aitl input[type="submit"],
-#zone_dataBox .aitl .bigValidInput,
-#zone_dataBox .aitl .aitl-submit-inline .bigValidInput,
-#zone_dataBox .aitl .bigValidInput.aitl-fixed-valid,
-#zone_dataBox .aitl .aitl_page.pilule_new .bigValidInput,
 #zone_dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button,
 .dataBox .aitl button,
 .dataBox .aitl input[type="button"],
 .dataBox .aitl input[type="submit"],
-.dataBox .aitl .bigValidInput,
 .dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button,
 #zone_dataBox .aitl .aitl_page.nouvelle_annonce .previewBox,
 .dataBox .aitl .aitl_page.nouvelle_annonce .previewBox {
@@ -716,13 +696,8 @@ form .variableSelectInputOptions .enabled,
 #zone_dataBox .aitl button:hover,
 #zone_dataBox .aitl input[type="button"]:hover,
 #zone_dataBox .aitl input[type="submit"]:hover,
-#zone_dataBox .aitl .bigValidInput:hover,
-#zone_dataBox .aitl .aitl-submit-inline .bigValidInput:hover,
-#zone_dataBox .aitl .bigValidInput.aitl-fixed-valid:hover,
-#zone_dataBox .aitl .aitl_page.pilule_new .bigValidInput:hover,
 #zone_dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button:hover,
 .dataBox .aitl button:hover,
-.dataBox .aitl .bigValidInput:hover,
 .dataBox .aitl .aitl_page.nouvelle_annonce #baliseButtons button:hover {
     color: var(--aitl-fond) !important;
 }
@@ -1168,33 +1143,3 @@ form div.sujet .left {
     background-position: 0 -23px !important;
 }
 
-/* ===== HORNY : COMPATIBILITÉ AITL NATIF (sans AITL Mémoire) ===== */
-body#ingame #zone_dataBox .aitl .bigValidInput[data-horny-aitl-label],
-body#ingame .dataBox .aitl .bigValidInput[data-horny-aitl-label] {
-    background-image: none !important;
-    background-color: var(--aitl-bouton, var(--couleur-secondaire)) !important;
-    filter: none !important;
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    box-sizing: border-box !important;
-    min-width: 110px !important;
-    min-height: 32px !important;
-    padding: 5px 14px !important;
-    border: 1px solid var(--couleur-primaire) !important;
-    color: var(--aitl-texte, #fff) !important;
-    font-weight: 700 !important;
-    font-size: 12px !important;
-    line-height: 20px !important;
-    text-indent: 0 !important;
-    text-align: center !important;
-    opacity: 1 !important;
-    visibility: visible !important;
-    cursor: pointer !important;
-    font-weight : bold;
-}
-body#ingame #zone_dataBox .aitl .bigValidInput[data-horny-aitl-label]:hover,
-body#ingame .dataBox .aitl .bigValidInput[data-horny-aitl-label]:hover {
-    background-color: var(--aitl-bouton-survol, var(--couleur-primaire)) !important;
-    color: var(--aitl-texte, #fff) !important;
-}
