@@ -1254,3 +1254,11 @@ form div.sujet .left {
     background-position: center !important;
     background-repeat: no-repeat !important;
 }
+
+/* v1.12.3 — Compensation des marges des textures PNG.
+   Seul le calque décoratif déborde : avatar et glitch inchangés. */
+.horny-avatar-frame[data-frame="neon"] .horny-avatar-frame-overlay.has-custom-frame { inset: -12% !important; }
+.horny-avatar-frame[data-frame="imperial"] .horny-avatar-frame-overlay.has-custom-frame { inset: -5% !important; }
+.horny-avatar-frame[data-frame="holo"] .horny-avatar-frame-overlay.has-custom-frame { inset: -10% !important; }
+.horny-avatar-frame[data-frame="cyber"] .horny-avatar-frame-overlay.has-custom-frame { inset: -7% !important; }
+.horny-avatar-frame[data-frame="circuit"] .horny-avatar-frame-overlay.has-custom-frame { inset: -7% !important; }
