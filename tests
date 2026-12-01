@@ -1274,3 +1274,13 @@ form div.sujet .left {
 /* Glitch superposé : aucune transformation de l’image native. */
 .horny-avatar-floating.horny-glitch[data-glitch-intensity="2"]::before { background: repeating-linear-gradient(0deg, transparent 0 4px, #35d7ed66 5px 7px, #e45b8b44 8px 9px); }
 .horny-avatar-floating.horny-glitch[data-glitch-intensity="3"]::before { background: repeating-linear-gradient(0deg, transparent 0 3px, #35d7ed99 4px 6px, #e45b8b88 7px 9px); }
+
+/* Textures PNG prédéfinies et personnalisées */
+.horny-avatar-frame .horny-avatar-frame-overlay.has-custom-frame {
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+    background-size: 100% 100% !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
