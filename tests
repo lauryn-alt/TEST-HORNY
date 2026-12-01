@@ -1262,3 +1262,10 @@ form div.sujet .left {
 .horny-avatar-frame[data-frame="holo"] .horny-avatar-frame-overlay.has-custom-frame { inset: -10% !important; }
 .horny-avatar-frame[data-frame="cyber"] .horny-avatar-frame-overlay.has-custom-frame { inset: -7% !important; }
 .horny-avatar-frame[data-frame="circuit"] .horny-avatar-frame-overlay.has-custom-frame { inset: -7% !important; }
+
+/* Décalage des informations à droite de l'avatar */
+#zone_fiche #txt_pseudo,
+#zone_fiche #txt_titre,
+#zone_fiche #txt_niveau {
+    translate: 10px 0 !important;
+}
